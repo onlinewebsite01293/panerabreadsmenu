@@ -5,7 +5,7 @@ import data from '@/data/lunch-menu.json';
 
 type Nutrition = { serving: string; cal: number; fatCal: number; fat: number; satFat: number; transFat: number; chol: number; sodium: number; carb: number; fiber: number; sugar: number; protein: number };
 type Item = { id: string; name: string; category: string; bread: string; description: string; vegetarian: boolean; nutFree: boolean; defaultPortion: string; portions: Record<string, Nutrition> };
-const items = data.items as Item[];
+const items = data.items as unknown as Item[];
 const categories = ['All Lunch Items', ...Array.from(new Set(items.map(item => item.category)))];
 const getPortion = (item: Item, size: string) => item.portions[size] ?? item.portions[item.defaultPortion] ?? Object.values(item.portions)[0];
 

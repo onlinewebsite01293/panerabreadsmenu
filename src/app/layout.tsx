@@ -8,7 +8,7 @@ import BackToTop from '@/components/BackToTop';
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://panerabreads-menus.com';
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: 'Panera Bread Menu' },
+  title: 'Panera Bread Menu',
   description: 'Browse the Panera Bread menu guide.',
   openGraph: { type: 'website', url: '/', siteName: 'Panera Bread Menu', title: 'Panera Bread Menu', description: 'Browse the Panera Bread menu guide.' },
   twitter: { card: 'summary', title: 'Panera Bread Menu', description: 'Browse the Panera Bread menu guide.', images: ['/icon.svg'] },
