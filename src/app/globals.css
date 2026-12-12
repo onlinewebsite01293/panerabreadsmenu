@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+@source "../../public/panera-hours-content.html";
+@theme {
+  --color-panera-green: #4a5d23;
+  --color-panera-greenDark: #3b4a1c;
+  --color-panera-greenLight: #eef2e6;
+  --color-panera-cream: #fbf8f3;
+  --color-panera-sand: #f3ede2;
+  --color-panera-crust: #d49a42;
+  --color-panera-crustLight: #fcf4e6;
+  --color-panera-espresso: #2c251d;
+  --color-panera-muted: #685e52;
+  --font-family-serif: Fraunces, Georgia, serif;
+  --font-family-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+html{scroll-behavior:smooth} ::selection{background:#fed7aa}

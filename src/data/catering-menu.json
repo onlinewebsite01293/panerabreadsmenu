@@ -1,0 +1,1398 @@
+{
+  "title": "The Panera Bread Catering Menu offers a wide range of fresh and delicious food options for meetings, parties, family gatherings, and other special events. It includes breakfast pastries, bagel packs, sandwich platters, boxed lunches, fresh salads, soups, mac & cheese, fruit bowls, cookies, desserts, and drinks. You can choose from individual meals or larger food packages based on your group size. Whether you need a quick breakfast, a lunch for your team, or food for a special occasion, Panera Bread catering has plenty of options to choose from. Prices and availability may vary by location.",
+  "intro": "",
+  "groups": [
+    {
+      "category": "Breakfast & Bakery",
+      "sections": [
+        {
+          "name": "Bakery",
+          "items": [
+            {
+              "name": "Morning Pastries",
+              "price": 40.49,
+              "calories": "—"
+            },
+            {
+              "name": "Morning Continental",
+              "price": 76.49,
+              "calories": "—"
+            },
+            {
+              "name": "Bagels & Morning Pastries",
+              "price": 40.99,
+              "calories": "—"
+            },
+            {
+              "name": "Bagel Pack",
+              "price": 18.99,
+              "calories": "—"
+            },
+            {
+              "name": "Dozen & a Half Bagels",
+              "price": 17.99,
+              "calories": "—"
+            },
+            {
+              "name": "Baker's Dozen Bagels",
+              "price": 13.99,
+              "calories": "—"
+            },
+            {
+              "name": "Tuesday Baker's Dozen",
+              "price": 9.99,
+              "calories": "—"
+            },
+            {
+              "name": "Half Dozen Bagels",
+              "price": 9.29,
+              "calories": "—"
+            },
+            {
+              "name": "Mini Orange Scones",
+              "price": 8.99,
+              "calories": "180 Cal / ea"
+            },
+            {
+              "name": "Asiago Croissant Twists",
+              "price": 11.39,
+              "calories": "100 Cal / ea"
+            },
+            {
+              "name": "Cinnamon Croissant Bites",
+              "price": 9.99,
+              "calories": "2,180 Cal"
+            },
+            {
+              "name": "Cinnamon Rolls",
+              "price": 10.99,
+              "calories": "580 Cal / ea"
+            },
+            {
+              "name": "Seasonal Pastries",
+              "price": 13.99,
+              "calories": "—"
+            }
+          ]
+        },
+        {
+          "name": "Boxed Breakfast",
+          "items": [
+            {
+              "name": "Wake-Up BLT Asiago Everything Bagel Stack Boxed Breakfast",
+              "price": 10.99,
+              "calories": "570 Cal"
+            },
+            {
+              "name": "Farmhouse Duo Asiago Bagel Stack Boxed Breakfast",
+              "price": 10.99,
+              "calories": "730 Cal"
+            },
+            {
+              "name": "Sausage & Egg Asiago Bagel Stack Boxed Breakfast",
+              "price": 10.99,
+              "calories": "810 Cal"
+            },
+            {
+              "name": "Bacon Double Take Sandwich Boxed Breakfast",
+              "price": 11.29,
+              "calories": "550 Cal"
+            },
+            {
+              "name": "Steak & Wake Sandwich Boxed Breakfast",
+              "price": 11.29,
+              "calories": "520 Cal"
+            },
+            {
+              "name": "Ham Croissant Benny Boxed Breakfast",
+              "price": 10.89,
+              "calories": "430 Cal"
+            },
+            {
+              "name": "Garden Avo & Egg White Sandwich Boxed Breakfast",
+              "price": 10.89,
+              "calories": "350 Cal"
+            },
+            {
+              "name": "Chipotle Chicken, Egg & Avo Sandwich Boxed Breakfast",
+              "price": 10.89,
+              "calories": "600 Cal"
+            },
+            {
+              "name": "Ciabatta Ham, Egg & Cheese Sandwich Boxed Breakfast",
+              "price": 10.89,
+              "calories": "460 Cal"
+            },
+            {
+              "name": "Croissant Sausage, Egg & Cheese Sandwich Boxed Breakfast",
+              "price": 10.89,
+              "calories": "620 Cal"
+            },
+            {
+              "name": "Ciabatta Sausage, Egg & Cheese Sandwich Boxed Breakfast",
+              "price": 10.89,
+              "calories": "610 Cal"
+            },
+            {
+              "name": "Croissant Bacon, Egg & Cheese Sandwich Boxed Breakfast",
+              "price": 10.89,
+              "calories": "480 Cal"
+            },
+            {
+              "name": "Ciabatta Bacon, Egg & Cheese Sandwich Boxed Breakfast",
+              "price": 10.89,
+              "calories": "470 Cal"
+            },
+            {
+              "name": "Croissant Egg & Cheese Sandwich Boxed Breakfast",
+              "price": 9.29,
+              "calories": "440 Cal"
+            },
+            {
+              "name": "Ciabatta Egg & Cheese Sandwich Boxed Breakfast",
+              "price": 9.29,
+              "calories": "430 Cal"
+            },
+            {
+              "name": "Spinach & Bacon Soufflé Boxed Breakfast",
+              "price": 10.89,
+              "calories": "550 Cal"
+            },
+            {
+              "name": "Four Cheese Soufflé Boxed Breakfast",
+              "price": 10.89,
+              "calories": "470 Cal"
+            },
+            {
+              "name": "Almond Pastry Boxed Breakfast",
+              "price": 7.69,
+              "calories": "470 Cal"
+            },
+            {
+              "name": "Cherry Pastry Boxed Breakfast",
+              "price": 7.69,
+              "calories": "330 Cal"
+            },
+            {
+              "name": "Cranberry Orange Slice Boxed Breakfast",
+              "price": 7.69,
+              "calories": "370 Cal"
+            },
+            {
+              "name": "Cocoa Marshmallow Cake Slice Boxed Breakfast",
+              "price": 7.69,
+              "calories": "420 Cal"
+            },
+            {
+              "name": "Pecan Braid Boxed Breakfast",
+              "price": 7.69,
+              "calories": "450 Cal"
+            },
+            {
+              "name": "Cinnamon Roll Boxed Breakfast",
+              "price": 7.69,
+              "calories": "580 Cal"
+            },
+            {
+              "name": "Chocolate Croissant Boxed Breakfast",
+              "price": 7.69,
+              "calories": "410 Cal"
+            },
+            {
+              "name": "Orange Scone Boxed Breakfast",
+              "price": 7.69,
+              "calories": "540 Cal"
+            },
+            {
+              "name": "Blueberry Muffin Boxed Breakfast",
+              "price": 7.69,
+              "calories": "530 Cal"
+            },
+            {
+              "name": "Chocolate Chip Muffie Boxed Breakfast",
+              "price": 7.69,
+              "calories": "340 Cal"
+            },
+            {
+              "name": "Steel Cut Oatmeal with Strawberries & Pecans Boxed Breakfast",
+              "price": 10.89,
+              "calories": "330 Cal"
+            },
+            {
+              "name": "Asiago Everything Bagel Boxed Breakfast",
+              "price": 7.69,
+              "calories": "370 Cal"
+            },
+            {
+              "name": "Asiago Bagel Boxed Breakfast",
+              "price": 7.69,
+              "calories": "350 Cal"
+            },
+            {
+              "name": "Cinnamon Crunch Bagel Boxed Breakfast",
+              "price": 7.69,
+              "calories": "430 Cal"
+            },
+            {
+              "name": "Cinnamon Swirl & Raisin Bagel Boxed Breakfast",
+              "price": 7.69,
+              "calories": "300 Cal"
+            },
+            {
+              "name": "Blueberry Bagel Boxed Breakfast",
+              "price": 7.69,
+              "calories": "290 Cal"
+            },
+            {
+              "name": "Chocolate Chip Bagel Boxed Breakfast",
+              "price": 7.69,
+              "calories": "330 Cal"
+            },
+            {
+              "name": "Plain Bagel Boxed Breakfast",
+              "price": 7.69,
+              "calories": "280 Cal"
+            },
+            {
+              "name": "Sesame Bagel Boxed Breakfast",
+              "price": 7.69,
+              "calories": "310 Cal"
+            },
+            {
+              "name": "Everything Bagel Boxed Breakfast",
+              "price": 7.69,
+              "calories": "300 Cal"
+            },
+            {
+              "name": "Multigrain Bagel Flat Boxed Breakfast",
+              "price": 7.69,
+              "calories": "190 Cal"
+            }
+          ]
+        },
+        {
+          "name": "Egg Sandwiches",
+          "items": [
+            {
+              "name": "Ham Croissant Benny",
+              "price": 6.89,
+              "calories": "430 Cal"
+            },
+            {
+              "name": "Bacon Double Take Sandwich",
+              "price": 6.99,
+              "calories": "550 Cal"
+            },
+            {
+              "name": "Steak & Wake Sandwich",
+              "price": 6.99,
+              "calories": "520 Cal"
+            },
+            {
+              "name": "Sausage & Egg Asiago Bagel Stack",
+              "price": 6.99,
+              "calories": "810 Cal"
+            },
+            {
+              "name": "Wake-Up BLT Asiago Everything Bagel Stack",
+              "price": 6.99,
+              "calories": "570 Cal"
+            },
+            {
+              "name": "Farmhouse Duo Asiago Bagel Stack",
+              "price": 6.99,
+              "calories": "730 Cal"
+            },
+            {
+              "name": "Chipotle Chicken, Egg & Avo Sandwich",
+              "price": 6.89,
+              "calories": "600 Cal"
+            },
+            {
+              "name": "Ciabatta Ham, Egg & Cheese Sandwich",
+              "price": 6.89,
+              "calories": "460 Cal"
+            },
+            {
+              "name": "Ciabatta Bacon, Egg & Cheese Sandwich",
+              "price": 6.89,
+              "calories": "470 Cal"
+            },
+            {
+              "name": "Garden Avo & Egg White Sandwich",
+              "price": 6.89,
+              "calories": "350 Cal"
+            },
+            {
+              "name": "Croissant Bacon, Egg & Cheese Sandwich",
+              "price": 6.89,
+              "calories": "480 Cal"
+            },
+            {
+              "name": "Ciabatta Sausage, Egg & Cheese Sandwich",
+              "price": 6.89,
+              "calories": "610 Cal"
+            },
+            {
+              "name": "Croissant Sausage, Egg & Cheese Sandwich",
+              "price": 6.89,
+              "calories": "620 Cal"
+            },
+            {
+              "name": "Ciabatta Egg & Cheese Sandwich",
+              "price": 5.69,
+              "calories": "430 Cal"
+            },
+            {
+              "name": "Croissant Egg & Cheese Sandwich",
+              "price": 5.69,
+              "calories": "440 Cal"
+            }
+          ]
+        },
+        {
+          "name": "Soufflés",
+          "items": [
+            {
+              "name": "Spinach & Bacon Soufflé",
+              "price": 6.99,
+              "calories": "550 Cal"
+            },
+            {
+              "name": "Four Cheese Soufflé",
+              "price": 6.99,
+              "calories": "470 Cal"
+            }
+          ]
+        },
+        {
+          "name": "Parfaits, Fruit & Oatmeal",
+          "items": [
+            {
+              "name": "Steel Cut Oatmeal with Strawberries & Pecans",
+              "price": 6.29,
+              "calories": "330 Cal"
+            },
+            {
+              "name": "Greek Yogurt with Berries Parfait - 5 Pack",
+              "price": 27.99,
+              "calories": "250 Cal / ea"
+            },
+            {
+              "name": "Greek Yogurt with Berries Parfait",
+              "price": 5.99,
+              "calories": "250 Cal"
+            },
+            {
+              "name": "Large Fruit Bowl",
+              "price": 47.99,
+              "calories": "570 Cal per serving"
+            },
+            {
+              "name": "Small Fruit Bowl",
+              "price": 29.29,
+              "calories": "280 Cal per serving"
+            },
+            {
+              "name": "Fruit Cup",
+              "price": 4.29,
+              "calories": "60 Cal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Sandwiches",
+      "sections": [
+        {
+          "name": "Sandwich Assortments",
+          "items": [
+            {
+              "name": "Deluxe Assortment",
+              "price": 102.99,
+              "calories": "—"
+            },
+            {
+              "name": "Hot Deluxe Assortment",
+              "price": 109.99,
+              "calories": "—"
+            },
+            {
+              "name": "Entertaining Assortment",
+              "price": 309.99,
+              "calories": "—"
+            },
+            {
+              "name": "Cold Assorted Sandwiches",
+              "price": 67.99,
+              "calories": "—"
+            },
+            {
+              "name": "Hot Assorted Sandwiches",
+              "price": 68.99,
+              "calories": "—"
+            },
+            {
+              "name": "Assorted Bagel Stacks",
+              "price": 52.99,
+              "calories": "—"
+            },
+            {
+              "name": "Kids Assorted Sandwiches",
+              "price": 31.49,
+              "calories": "—"
+            }
+          ]
+        },
+        {
+          "name": "Cold Sandwich Boxed Lunch",
+          "items": [
+            {
+              "name": "Grilled Chicken & Avo BLT Boxed Lunch",
+              "price": 16.29,
+              "calories": "940 Cal"
+            },
+            {
+              "name": "Bacon Turkey Bravo® Boxed Lunch",
+              "price": 14.69,
+              "calories": "850 Cal"
+            },
+            {
+              "name": "Tomato Basil BLT Boxed Lunch",
+              "price": 12.89,
+              "calories": "780 Cal"
+            },
+            {
+              "name": "Mediterranean Veggie Boxed Lunch",
+              "price": 12.89,
+              "calories": "520 Cal"
+            },
+            {
+              "name": "Tuna Salad Sandwich Boxed Lunch",
+              "price": 12.89,
+              "calories": "590 Cal"
+            },
+            {
+              "name": "Cranberry Walnut Chicken Salad Sandwich Boxed Lunch",
+              "price": 12.89,
+              "calories": "690 Cal"
+            },
+            {
+              "name": "Turkey & Cheddar Sandwich Boxed Lunch",
+              "price": 12.89,
+              "calories": "830 Cal"
+            },
+            {
+              "name": "Ham & Cheddar Sandwich Boxed Lunch",
+              "price": 12.89,
+              "calories": "840 Cal"
+            }
+          ]
+        },
+        {
+          "name": "Hot Sandwich Boxed Lunch",
+          "items": [
+            {
+              "name": "French Ciabatta Dipper Boxed Lunch",
+              "price": 14.49,
+              "calories": "1,240 Cal"
+            },
+            {
+              "name": "Chicken Pesto Ciabatta Dipper Boxed Lunch",
+              "price": 14.49,
+              "calories": "1,010 Cal"
+            },
+            {
+              "name": "Chicken Roma Asiago Bagel Stack Boxed Lunch",
+              "price": 10.99,
+              "calories": "610 Cal"
+            },
+            {
+              "name": "Spicy Steak Asiago Bagel Stack Boxed Lunch",
+              "price": 10.99,
+              "calories": "630 Cal"
+            },
+            {
+              "name": "Chicken Bacon Rancher Boxed Lunch",
+              "price": 14.69,
+              "calories": "1,010 Cal"
+            },
+            {
+              "name": "Spicy Fiesta Chicken Boxed Lunch",
+              "price": 14.69,
+              "calories": "940 Cal"
+            },
+            {
+              "name": "Ciabatta Cheesesteak Boxed Lunch",
+              "price": 16.29,
+              "calories": "1,160 Cal"
+            },
+            {
+              "name": "Chipotle Chicken Avo Melt Boxed Lunch",
+              "price": 14.69,
+              "calories": "1,000 Cal"
+            },
+            {
+              "name": "Toasted Italiano Boxed Lunch",
+              "price": 16.29,
+              "calories": "1,330 Cal"
+            },
+            {
+              "name": "Toasted Frontega Chicken® Boxed Lunch",
+              "price": 14.69,
+              "calories": "860 Cal"
+            },
+            {
+              "name": "Toasted Caprese Focaccia Boxed Lunch",
+              "price": 14.69,
+              "calories": "730 Cal"
+            },
+            {
+              "name": "Smokehouse BBQ Chicken Boxed Lunch",
+              "price": 14.69,
+              "calories": "820 Cal"
+            }
+          ]
+        },
+        {
+          "name": "You Pick Two Boxed Lunches",
+          "items": [
+            {
+              "name": "You Pick Two® Boxed Lunch",
+              "price": 13.89,
+              "calories": "—"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Kids",
+      "sections": [
+        {
+          "name": "Kids",
+          "items": [
+            {
+              "name": "Kids Assorted Sandwiches",
+              "price": 31.49,
+              "calories": "—"
+            },
+            {
+              "name": "Mac & Cheese",
+              "price": 26.99,
+              "calories": "1,950 Cal"
+            },
+            {
+              "name": "Broccoli Cheddar Soup",
+              "price": 23.59,
+              "calories": "990 Cal"
+            },
+            {
+              "name": "Small Fruit Bowl",
+              "price": 29.29,
+              "calories": "280 Cal per serving"
+            },
+            {
+              "name": "Large Fruit Bowl",
+              "price": 47.99,
+              "calories": "570 Cal per serving"
+            },
+            {
+              "name": "Petite Cookies",
+              "price": 6.99,
+              "calories": "100 Cal / ea"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Salads",
+      "sections": [
+        {
+          "name": "Catering Salads",
+          "items": [
+            {
+              "name": "Small Ultimate Garden Steak Salad",
+              "price": 46.29,
+              "calories": "1,880 Cal"
+            },
+            {
+              "name": "Small Farmhouse Crunch Salad",
+              "price": 39.49,
+              "calories": "1,860 Cal"
+            },
+            {
+              "name": "Small Harvest Medley Chicken Salad",
+              "price": 42.39,
+              "calories": "2,110 Cal"
+            },
+            {
+              "name": "Small Harvest Medley Salad",
+              "price": 39.49,
+              "calories": "1,770 Cal"
+            },
+            {
+              "name": "Small Green Goddess Chicken Cobb Salad",
+              "price": 42.39,
+              "calories": "1,420 Cal"
+            },
+            {
+              "name": "Small Southwest Chicken Ranch Salad",
+              "price": 42.39,
+              "calories": "1,890 Cal"
+            },
+            {
+              "name": "Small Fuji Apple Chicken Salad",
+              "price": 39.49,
+              "calories": "1,640 Cal"
+            },
+            {
+              "name": "Small Fuji Apple Salad",
+              "price": 33.49,
+              "calories": "1,300 Cal"
+            },
+            {
+              "name": "Small Ranch Parm BLT Salad",
+              "price": 39.49,
+              "calories": "1,740 Cal"
+            },
+            {
+              "name": "Small Asian Sesame Chicken Salad",
+              "price": 39.49,
+              "calories": "1,260 Cal"
+            },
+            {
+              "name": "Small Asian Sesame Salad",
+              "price": 33.49,
+              "calories": "920 Cal"
+            },
+            {
+              "name": "Small Caesar Salad with Chicken",
+              "price": 39.49,
+              "calories": "1,590 Cal"
+            },
+            {
+              "name": "Small Caesar Salad",
+              "price": 33.49,
+              "calories": "1,250 Cal"
+            },
+            {
+              "name": "Small Greek Salad with Chicken",
+              "price": 39.49,
+              "calories": "1,740 Cal"
+            },
+            {
+              "name": "Small Greek Salad",
+              "price": 33.49,
+              "calories": "1,390 Cal"
+            }
+          ]
+        },
+        {
+          "name": "Salad Boxed Lunch",
+          "items": [
+            {
+              "name": "Ultimate Garden Steak Salad Boxed Lunch",
+              "price": 18.19,
+              "calories": "800 Cal"
+            },
+            {
+              "name": "Farmhouse Crunch Salad Boxed Lunch",
+              "price": 15.39,
+              "calories": "790 Cal"
+            },
+            {
+              "name": "Green Goddess Chicken Cobb Salad Boxed Lunch",
+              "price": 16.79,
+              "calories": "580 Cal"
+            },
+            {
+              "name": "Southwest Chicken Ranch Salad Boxed Lunch",
+              "price": 16.79,
+              "calories": "810 Cal"
+            },
+            {
+              "name": "Harvest Medley Chicken Salad Boxed Lunch",
+              "price": 16.79,
+              "calories": "880 Cal"
+            },
+            {
+              "name": "Harvest Medley Salad Boxed Lunch",
+              "price": 15.39,
+              "calories": "750 Cal"
+            },
+            {
+              "name": "Fuji Apple Chicken Salad Boxed Lunch",
+              "price": 15.39,
+              "calories": "700 Cal"
+            },
+            {
+              "name": "Fuji Apple Salad Boxed Lunch",
+              "price": 12.19,
+              "calories": "560 Cal"
+            },
+            {
+              "name": "Ranch Parm BLT Salad Boxed Lunch",
+              "price": 15.39,
+              "calories": "750 Cal"
+            },
+            {
+              "name": "Asian Sesame Chicken Salad Boxed Lunch",
+              "price": 15.39,
+              "calories": "530 Cal"
+            },
+            {
+              "name": "Asian Sesame Salad Boxed Lunch",
+              "price": 12.19,
+              "calories": "390 Cal"
+            },
+            {
+              "name": "Caesar Salad with Chicken Boxed Lunch",
+              "price": 15.39,
+              "calories": "670 Cal"
+            },
+            {
+              "name": "Caesar Salad Boxed Lunch",
+              "price": 12.19,
+              "calories": "530 Cal"
+            },
+            {
+              "name": "Greek Salad with Chicken Boxed Lunch",
+              "price": 15.39,
+              "calories": "760 Cal"
+            },
+            {
+              "name": "Greek Salad Boxed Lunch",
+              "price": 12.19,
+              "calories": "630 Cal"
+            }
+          ]
+        },
+        {
+          "name": "You Pick Two Boxed Lunches",
+          "items": [
+            {
+              "name": "You Pick Two® Boxed Lunch",
+              "price": 13.89,
+              "calories": "—"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Boxed Lunches",
+      "sections": [
+        {
+          "name": "Hot Sandwich Boxed Lunch",
+          "items": [
+            {
+              "name": "French Ciabatta Dipper Boxed Lunch",
+              "price": 14.49,
+              "calories": "1,240 Cal"
+            },
+            {
+              "name": "Chicken Pesto Ciabatta Dipper Boxed Lunch",
+              "price": 14.49,
+              "calories": "1,010 Cal"
+            },
+            {
+              "name": "Chicken Roma Asiago Bagel Stack Boxed Lunch",
+              "price": 10.99,
+              "calories": "610 Cal"
+            },
+            {
+              "name": "Spicy Steak Asiago Bagel Stack Boxed Lunch",
+              "price": 10.99,
+              "calories": "630 Cal"
+            },
+            {
+              "name": "Chicken Bacon Rancher Boxed Lunch",
+              "price": 14.69,
+              "calories": "1,010 Cal"
+            },
+            {
+              "name": "Spicy Fiesta Chicken Boxed Lunch",
+              "price": 14.69,
+              "calories": "940 Cal"
+            },
+            {
+              "name": "Ciabatta Cheesesteak Boxed Lunch",
+              "price": 16.29,
+              "calories": "1,160 Cal"
+            },
+            {
+              "name": "Chipotle Chicken Avo Melt Boxed Lunch",
+              "price": 14.69,
+              "calories": "1,000 Cal"
+            },
+            {
+              "name": "Toasted Italiano Boxed Lunch",
+              "price": 16.29,
+              "calories": "1,330 Cal"
+            },
+            {
+              "name": "Toasted Frontega Chicken® Boxed Lunch",
+              "price": 14.69,
+              "calories": "860 Cal"
+            },
+            {
+              "name": "Toasted Caprese Focaccia Boxed Lunch",
+              "price": 14.69,
+              "calories": "730 Cal"
+            },
+            {
+              "name": "Smokehouse BBQ Chicken Boxed Lunch",
+              "price": 14.69,
+              "calories": "820 Cal"
+            }
+          ]
+        },
+        {
+          "name": "Cold Sandwich Boxed Lunch",
+          "items": [
+            {
+              "name": "Grilled Chicken & Avo BLT Boxed Lunch",
+              "price": 16.29,
+              "calories": "940 Cal"
+            },
+            {
+              "name": "Bacon Turkey Bravo® Boxed Lunch",
+              "price": 14.69,
+              "calories": "850 Cal"
+            },
+            {
+              "name": "Tomato Basil BLT Boxed Lunch",
+              "price": 12.89,
+              "calories": "780 Cal"
+            },
+            {
+              "name": "Mediterranean Veggie Boxed Lunch",
+              "price": 12.89,
+              "calories": "520 Cal"
+            },
+            {
+              "name": "Tuna Salad Sandwich Boxed Lunch",
+              "price": 12.89,
+              "calories": "590 Cal"
+            },
+            {
+              "name": "Cranberry Walnut Chicken Salad Sandwich Boxed Lunch",
+              "price": 12.89,
+              "calories": "690 Cal"
+            },
+            {
+              "name": "Turkey & Cheddar Sandwich Boxed Lunch",
+              "price": 12.89,
+              "calories": "830 Cal"
+            },
+            {
+              "name": "Ham & Cheddar Sandwich Boxed Lunch",
+              "price": 12.89,
+              "calories": "840 Cal"
+            }
+          ]
+        },
+        {
+          "name": "Salad Boxed Lunch",
+          "items": [
+            {
+              "name": "Ultimate Garden Steak Salad Boxed Lunch",
+              "price": 18.19,
+              "calories": "800 Cal"
+            },
+            {
+              "name": "Farmhouse Crunch Salad Boxed Lunch",
+              "price": 15.39,
+              "calories": "790 Cal"
+            },
+            {
+              "name": "Green Goddess Chicken Cobb Salad Boxed Lunch",
+              "price": 16.79,
+              "calories": "580 Cal"
+            },
+            {
+              "name": "Southwest Chicken Ranch Salad Boxed Lunch",
+              "price": 16.79,
+              "calories": "810 Cal"
+            },
+            {
+              "name": "Harvest Medley Chicken Salad Boxed Lunch",
+              "price": 16.79,
+              "calories": "880 Cal"
+            },
+            {
+              "name": "Harvest Medley Salad Boxed Lunch",
+              "price": 15.39,
+              "calories": "750 Cal"
+            },
+            {
+              "name": "Fuji Apple Chicken Salad Boxed Lunch",
+              "price": 15.39,
+              "calories": "700 Cal"
+            },
+            {
+              "name": "Fuji Apple Salad Boxed Lunch",
+              "price": 12.19,
+              "calories": "560 Cal"
+            },
+            {
+              "name": "Ranch Parm BLT Salad Boxed Lunch",
+              "price": 15.39,
+              "calories": "750 Cal"
+            },
+            {
+              "name": "Asian Sesame Chicken Salad Boxed Lunch",
+              "price": 15.39,
+              "calories": "530 Cal"
+            },
+            {
+              "name": "Asian Sesame Salad Boxed Lunch",
+              "price": 12.19,
+              "calories": "390 Cal"
+            },
+            {
+              "name": "Caesar Salad with Chicken Boxed Lunch",
+              "price": 15.39,
+              "calories": "670 Cal"
+            },
+            {
+              "name": "Caesar Salad Boxed Lunch",
+              "price": 12.19,
+              "calories": "530 Cal"
+            },
+            {
+              "name": "Greek Salad with Chicken Boxed Lunch",
+              "price": 15.39,
+              "calories": "760 Cal"
+            },
+            {
+              "name": "Greek Salad Boxed Lunch",
+              "price": 12.19,
+              "calories": "630 Cal"
+            }
+          ]
+        },
+        {
+          "name": "You Pick Two Boxed Lunches",
+          "items": [
+            {
+              "name": "You Pick Two® Boxed Lunch",
+              "price": 13.89,
+              "calories": "—"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Soups & Mac",
+      "sections": [
+        {
+          "name": "Mac & Cheese for a Group",
+          "items": [
+            {
+              "name": "Bacon Mac & Cheese",
+              "price": 29.99,
+              "calories": "2,110 Cal"
+            },
+            {
+              "name": "Mac & Cheese",
+              "price": 26.99,
+              "calories": "1,950 Cal"
+            }
+          ]
+        },
+        {
+          "name": "Soups for a Group",
+          "items": [
+            {
+              "name": "Broccoli Cheddar Soup",
+              "price": 23.59,
+              "calories": "990 Cal"
+            },
+            {
+              "name": "Rustic Baked Potato Soup",
+              "price": 23.59,
+              "calories": "990 Cal"
+            },
+            {
+              "name": "Three Cheese Lasagna Soup",
+              "price": 23.59,
+              "calories": "820 Cal"
+            },
+            {
+              "name": "Homestyle Chicken Noodle Soup",
+              "price": 23.59,
+              "calories": "420 Cal"
+            },
+            {
+              "name": "Creamy Tomato Soup",
+              "price": 23.59,
+              "calories": "840 Cal"
+            },
+            {
+              "name": "Autumn Squash Soup",
+              "price": 23.59,
+              "calories": "760 Cal"
+            },
+            {
+              "name": "Cream of Chicken & Wild Rice Soup",
+              "price": 23.59,
+              "calories": "700 Cal"
+            },
+            {
+              "name": "Bistro French Onion Soup",
+              "price": 23.59,
+              "calories": "810 Cal"
+            }
+          ]
+        },
+        {
+          "name": "You Pick Two Boxed Lunches",
+          "items": [
+            {
+              "name": "You Pick Two® Boxed Lunch",
+              "price": 13.89,
+              "calories": "—"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Beverages",
+      "sections": [
+        {
+          "name": "Hot Drink Totes",
+          "items": [
+            {
+              "name": "Hazelnut Coffee Tote",
+              "price": 22.49,
+              "calories": "35 Cal per Tote"
+            },
+            {
+              "name": "Cafe Blend Light Roast Coffee Tote",
+              "price": 22.49,
+              "calories": "35 Cal per Tote"
+            },
+            {
+              "name": "Cafe Blend Dark Roast Coffee Tote",
+              "price": 22.49,
+              "calories": "35 Cal per Tote"
+            },
+            {
+              "name": "Decaf Coffee Tote",
+              "price": 22.49,
+              "calories": "15 Cal per Tote"
+            },
+            {
+              "name": "Hot Tea Tote",
+              "price": 22.49,
+              "calories": "—"
+            },
+            {
+              "name": "Signature Hot Chocolate Tote",
+              "price": 23.49,
+              "calories": "3,530 Cal per Tote"
+            }
+          ]
+        },
+        {
+          "name": "Cold Drink Totes",
+          "items": [
+            {
+              "name": "Cherry Lime Fresca - Two Half Gallons",
+              "price": 17.99,
+              "calories": "1,930 Cal per two containers"
+            },
+            {
+              "name": "Strawberry Basil Lemonade Fresca - Two Half Gallons",
+              "price": 17.99,
+              "calories": "1,750 Cal per two containers"
+            },
+            {
+              "name": "Premium Orange Juice - Two Half Gallons",
+              "price": 22.69,
+              "calories": "1,800 Cal per two containers"
+            },
+            {
+              "name": "Passion Papaya Iced Green Tea - Naturally Flavored - Two Half Gallons",
+              "price": 13.99,
+              "calories": "920 Cal per two containers"
+            },
+            {
+              "name": "Blackberry Hibiscus Iced Tea - Naturally Flavored Herbal Tea - Two Half Gallons",
+              "price": 13.99,
+              "calories": "—"
+            },
+            {
+              "name": "Agave Lemonade - Two Half Gallons",
+              "price": 13.99,
+              "calories": "1,350 Cal per two containers"
+            },
+            {
+              "name": "Tea Unsweetened - Two Half Gallons",
+              "price": 13.99,
+              "calories": "40 Cal per two containers"
+            },
+            {
+              "name": "Cafe Blend Iced Coffee - Two Half Gallons",
+              "price": 16.89,
+              "calories": "40 Cal per two containers"
+            }
+          ]
+        },
+        {
+          "name": "Individual Soda & Water",
+          "items": [
+            {
+              "name": "Bottled Water",
+              "price": 2.89,
+              "calories": "—"
+            },
+            {
+              "name": "Bottled Panera Iced Green Tea",
+              "price": 3.89,
+              "calories": "130 Cal"
+            },
+            {
+              "name": "Pepsi Can",
+              "price": 2.29,
+              "calories": "150 Cal"
+            },
+            {
+              "name": "Diet Pepsi Can",
+              "price": 2.29,
+              "calories": "—"
+            },
+            {
+              "name": "Orange Juice",
+              "price": 3.59,
+              "calories": "160 Cal"
+            },
+            {
+              "name": "Organic Chocolate Milk",
+              "price": 2.59,
+              "calories": "150 Cal"
+            },
+            {
+              "name": "Organic White Milk",
+              "price": 2.59,
+              "calories": "110 Cal"
+            },
+            {
+              "name": "Organic Apple Juice",
+              "price": 2.59,
+              "calories": "100 Cal"
+            }
+          ]
+        },
+        {
+          "name": "Two Liters of Soda",
+          "items": [
+            {
+              "name": "Pepsi 2-Liter",
+              "price": 3.59,
+              "calories": "150 Cal per 12 fl oz"
+            },
+            {
+              "name": "Diet Pepsi 2-Liter",
+              "price": 3.59,
+              "calories": "—"
+            },
+            {
+              "name": "Starry 2-Liter",
+              "price": 3.59,
+              "calories": "150 Cal per 12 fl oz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Bakery",
+      "sections": [
+        {
+          "name": "Bakery",
+          "items": [
+            {
+              "name": "Dubai Style Chocolate Pistachio Cookies",
+              "price": 22.29,
+              "calories": "220 Cal / ea"
+            },
+            {
+              "name": "PB&J Cookies",
+              "price": 11.19,
+              "calories": "390 Cal / ea"
+            },
+            {
+              "name": "Seasonal Cookies",
+              "price": 22.79,
+              "calories": "—"
+            },
+            {
+              "name": "Seasonal Pastries",
+              "price": 13.99,
+              "calories": "—"
+            },
+            {
+              "name": "Asiago Croissant Twists",
+              "price": 11.39,
+              "calories": "100 Cal / ea"
+            },
+            {
+              "name": "Cinnamon Croissant Bites",
+              "price": 9.99,
+              "calories": "2,180 Cal"
+            },
+            {
+              "name": "Mitten Cookie 12-Pack",
+              "price": 23.99,
+              "calories": "410 Cal / ea"
+            },
+            {
+              "name": "Brownies",
+              "price": 31.49,
+              "calories": "520 Cal / ea"
+            },
+            {
+              "name": "Cookies & Brownies",
+              "price": 27.99,
+              "calories": "—"
+            },
+            {
+              "name": "Cookies",
+              "price": 22.29,
+              "calories": "—"
+            },
+            {
+              "name": "Petite Cookies",
+              "price": 6.99,
+              "calories": "100 Cal / ea"
+            },
+            {
+              "name": "Mini Orange Scones",
+              "price": 8.99,
+              "calories": "180 Cal / ea"
+            },
+            {
+              "name": "Cinnamon Rolls",
+              "price": 10.99,
+              "calories": "580 Cal / ea"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Sides & Spreads",
+      "sections": [
+        {
+          "name": "Sides",
+          "items": [
+            {
+              "name": "Asiago Croissant Twists",
+              "price": 11.39,
+              "calories": "100 Cal / ea"
+            },
+            {
+              "name": "Cinnamon Croissant Bites",
+              "price": 9.99,
+              "calories": "2,180 Cal"
+            },
+            {
+              "name": "Small Fruit Bowl",
+              "price": 29.29,
+              "calories": "280 Cal per serving"
+            },
+            {
+              "name": "Large Fruit Bowl",
+              "price": 47.99,
+              "calories": "570 Cal per serving"
+            },
+            {
+              "name": "Fruit Cup",
+              "price": 4.29,
+              "calories": "60 Cal"
+            },
+            {
+              "name": "Greek Yogurt with Berries Parfait - 5 Pack",
+              "price": 27.99,
+              "calories": "250 Cal / ea"
+            },
+            {
+              "name": "Greek Yogurt with Berries Parfait",
+              "price": 5.99,
+              "calories": "250 Cal"
+            },
+            {
+              "name": "Apple",
+              "price": 1.49,
+              "calories": "80 Cal"
+            },
+            {
+              "name": "French Baguette",
+              "price": 1.19,
+              "calories": "190 Cal"
+            },
+            {
+              "name": "Chips",
+              "price": 1.39,
+              "calories": "150 Cal"
+            }
+          ]
+        },
+        {
+          "name": "Spreads",
+          "items": [
+            {
+              "name": "Plain Cream Cheese Spread – Individual 1.5 oz",
+              "price": 1.8,
+              "calories": "110 Cal per 1.5 oz Container"
+            },
+            {
+              "name": "Honey Pecan Cream Cheese Spread – Individual 1.5 oz",
+              "price": 1.8,
+              "calories": "110 Cal"
+            },
+            {
+              "name": "Plain Cream Cheese Spread – Tub 8 oz",
+              "price": 3.69,
+              "calories": "80 Cal per 1 oz"
+            },
+            {
+              "name": "Honey Pecan Cream Cheese Spread – Tub 8 oz",
+              "price": 3.69,
+              "calories": "80 Cal per 1 oz"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What food does Panera catering offer?",
+      "answer": "Panera catering offers a variety of food for different events and group sizes. The menu includes breakfast boxes, bagel packs, sandwich platters, boxed lunches, salads, soups, mac & cheese, bakery items, fruit bowls, cookies, desserts, and drinks. Popular choices include bagel assortments, sandwich boxes, salad trays, and cookie packs."
+    },
+    {
+      "question": "How many people does Panera catering serve?",
+      "answer": "Panera catering has options for both small and large groups. Some trays and platters serve around 8–10 people, while boxed lunches are made for individuals. You can also find food packages for 5, 10, or more people, depending on the item."
+    },
+    {
+      "question": "How far in advance should I order Panera catering?",
+      "answer": "It is best to place your Panera catering order at least 24 hours in advance. For larger events with 30 or more people, ordering about 48 hours ahead is a good idea. This gives the café enough time to prepare your food. Order availability may vary by location."
+    },
+    {
+      "question": "Does Panera deliver catering orders?",
+      "answer": "Yes, Panera offers catering delivery and pickup at many locations. You can place an order through the Panera website or app and choose a suitable pickup or delivery time. Delivery fees, minimum orders, and availability may vary by location."
+    },
+    {
+      "question": "Does Panera catering have vegetarian or gluten-conscious options?",
+      "answer": "Yes, Panera catering offers several vegetarian options, including salads, soups, mac & cheese, and some sandwiches. You may also find items marked as gluten-conscious. However, Panera cannot guarantee that these items are completely gluten-free because food may come into contact with gluten during preparation."
+    }
+  ]
+}

@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panera Bread Hours & Menu Schedule</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Fraunces (warm editorial serif) & Plus Jakarta Sans (clean UI sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        panera: {
+                            green: '#4a5d23',
+                            greenDark: '#3b4a1c',
+                            greenLight: '#eef2e6',
+                            cream: '#fbf8f3',
+                            sand: '#f3ede2',
+                            crust: '#d49a42',
+                            crustLight: '#fcf4e6',
+                            espresso: '#2c251d',
+                            muted: '#685e52'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Fraunces', 'Georgia', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-panera-cream text-panera-espresso font-sans antialiased selection:bg-panera-green selection:text-white">
+
+    <!-- Top Warm Bakery Header -->
+    <section class="bg-panera-green text-white shadow-md border border-panera-greenDark rounded-3xl overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <!-- Artisan Bread / Wheat SVG Emblem -->
+                <div class="w-11 h-11 rounded-2xl bg-panera-crust/20 border border-panera-crust/40 flex items-center justify-center text-panera-crust shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                        <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                        <line x1="6" y1="2" x2="6" y2="4"/>
+                        <line x1="10" y1="2" x2="10" y2="4"/>
+                        <line x1="14" y1="2" x2="14" y2="4"/>
+                    </svg>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <h1 class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-white">Panera Bread Hours</h1>
+                        <span class="hidden md:inline-block text-xs font-semibold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-panera-greenDark text-panera-crust border border-panera-crust/30">Cafe Guide</span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-stone-200">Opening times, breakfast cutoffs &amp; daily bakery schedules</p>
+                </div>
+            </div>
+
+            <!-- Official Locator CTA -->
+            <a href="https://www.panerabread.com/en-us/cafe-locator.html" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center gap-2 bg-panera-crust hover:bg-amber-600 text-panera-espresso font-semibold text-sm px-4 py-2.5 rounded-xl shadow-sm transition-all duration-200 active:scale-95">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span>Find Exact Cafe Hours</span>
+            </a>
+        </div>
+    </section>
+
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-8">
+
+        <!-- Section 1: Location Preset Switcher -->
+        <section aria-label="Cafe Location Type Preset" class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-stone-200/80">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-panera-green">Step 1: Select Cafe Format</span>
+                    <h2 class="font-serif text-lg font-bold text-panera-espresso">Typical Location Preset</h2>
+                    <p class="text-xs text-panera-muted">Hours vary by neighborhood. Switch presets to preview typical schedules.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 w-full md:w-auto" id="preset-buttons">
+                    <button type="button" data-preset="suburban" class="preset-btn text-left px-4 py-3 rounded-xl border-2 transition-all cursor-pointer border-panera-green bg-panera-greenLight/70">
+                        <div class="font-bold text-sm text-panera-espresso">Suburban Cafe</div>
+                        <div class="text-xs text-panera-muted mt-0.5">Standard 6 AM – 9 PM</div>
+                    </button>
+                    <button type="button" data-preset="drivethru" class="preset-btn text-left px-4 py-3 rounded-xl border-2 transition-all cursor-pointer border-stone-200 bg-panera-cream hover:border-panera-crust">
+                        <div class="font-bold text-sm text-panera-espresso">Early Drive-Thru</div>
+                        <div class="text-xs text-panera-muted mt-0.5">Commuter 5:30 AM – 9:30 PM</div>
+                    </button>
+                    <button type="button" data-preset="mall" class="preset-btn text-left px-4 py-3 rounded-xl border-2 transition-all cursor-pointer border-stone-200 bg-panera-cream hover:border-panera-crust">
+                        <div class="font-bold text-sm text-panera-espresso">Mall / Urban Cafe</div>
+                        <div class="text-xs text-panera-muted mt-0.5">Retail 7:30 AM – 8:00 PM</div>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Live Status & Interactive Time/Day Checker -->
+        <section aria-label="Live Status and Time Simulator" class="bg-white rounded-3xl shadow-md border border-stone-200/90 overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+                
+                <!-- Left Column: Live Status Display -->
+                <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between bg-gradient-to-br from-white via-panera-cream/60 to-panera-crustLight/40">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                            <span id="mode-badge" class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-panera-greenLight text-panera-green">
+                                <span class="w-2 h-2 rounded-full bg-panera-green animate-pulse"></span>
+                                Live Local Time
+                            </span>
+                            <span id="active-preset-label" class="text-xs font-medium text-panera-muted">Suburban Cafe Schedule</span>
+                        </div>
+
+                        <!-- Open / Closed Hero Status -->
+                        <div class="flex items-center gap-3.5 mb-3">
+                            <div id="status-indicator-dot" class="w-4 h-4 rounded-full bg-emerald-600 ring-4 ring-emerald-100 shrink-0"></div>
+                            <h2 id="status-headline" class="font-serif text-3xl sm:text-4xl font-bold text-panera-espresso tracking-tight">
+                                Open Now
+                            </h2>
+                        </div>
+
+                        <p id="status-subtext" class="text-base sm:text-lg font-medium text-panera-green mb-6">
+                            Serving Breakfast Menu (Soufflés, Sandwiches &amp; Bakery)
+                        </p>
+                    </div>
+
+                    <!-- Countdown & Next Transition Cards -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-4 border-t border-stone-200/80">
+                        <div class="bg-white/90 rounded-2xl p-4 border border-stone-200/70 shadow-sm">
+                            <div class="text-xs font-semibold uppercase tracking-wider text-panera-muted mb-1" id="countdown-label">Breakfast Ends In</div>
+                            <div class="font-serif text-2xl font-bold text-panera-espresso" id="countdown-value">1 hr 24 mins</div>
+                            <div class="text-xs text-panera-muted mt-1" id="countdown-detail">Lunch &amp; Dinner begins at 10:30 AM</div>
+                        </div>
+                        <div class="bg-white/90 rounded-2xl p-4 border border-stone-200/70 shadow-sm">
+                            <div class="text-xs font-semibold uppercase tracking-wider text-panera-muted mb-1">Today's Cafe Hours</div>
+                            <div class="font-serif text-xl sm:text-2xl font-bold text-panera-espresso" id="today-hours-value">6:00 AM – 9:00 PM</div>
+                            <div class="text-xs text-panera-muted mt-1" id="selected-day-display">Wednesday</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Time & Day Tester -->
+                <div class="lg:col-span-5 bg-panera-sand/70 p-6 sm:p-8 border-t lg:border-t-0 lg:border-l border-stone-200/90 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <h3 class="font-serif text-lg font-bold text-panera-espresso flex items-center gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-panera-crust" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                                Test Any Day &amp; Time
+                            </h3>
+                            <button type="button" id="reset-live-btn" class="text-xs font-semibold text-panera-green hover:text-panera-greenDark underline underline-offset-2 hidden cursor-pointer">
+                                Reset to Now
+                            </button>
+                        </div>
+                        <p class="text-xs text-panera-muted mb-5">
+                            Planning a morning coffee run or late lunch? Simulate any day and time to check menu availability.
+                        </p>
+
+                        <div class="space-y-4">
+                            <!-- Day Selector -->
+                            <div>
+                                <label for="sim-day" class="block text-xs font-bold uppercase tracking-wider text-panera-espresso mb-1.5">Day of the Week</label>
+                                <select id="sim-day" class="w-full rounded-xl border border-stone-300 bg-white px-3.5 py-2.5 text-sm font-medium text-panera-espresso shadow-sm focus:border-panera-green focus:outline-none focus:ring-2 focus:ring-panera-green/20">
+                                    <option value="1">Monday</option>
+                                    <option value="2">Tuesday</option>
+                                    <option value="3">Wednesday</option>
+                                    <option value="4">Thursday</option>
+                                    <option value="5">Friday</option>
+                                    <option value="6">Saturday (Weekend Cutoff)</option>
+                                    <option value="0">Sunday (Weekend Cutoff)</option>
+                                </select>
+                            </div>
+
+                            <!-- Time Selector -->
+                            <div>
+                                <label for="sim-time" class="block text-xs font-bold uppercase tracking-wider text-panera-espresso mb-1.5">Time of Day</label>
+                                <input type="time" id="sim-time" class="w-full rounded-xl border border-stone-300 bg-white px-3.5 py-2.5 text-sm font-medium text-panera-espresso shadow-sm focus:border-panera-green focus:outline-none focus:ring-2 focus:ring-panera-green/20">
+                            </div>
+
+                            <!-- Quick Jump Chips -->
+                            <div>
+                                <span class="block text-[11px] font-semibold uppercase tracking-wider text-panera-muted mb-2">Quick Time Jumps</span>
+                                <div class="flex flex-wrap gap-1.5">
+                                    <button type="button" data-jump="06:30" class="quick-jump-btn text-xs font-medium px-2.5 py-1.5 rounded-lg bg-white hover:bg-panera-crustLight border border-stone-200 text-panera-espresso transition cursor-pointer">6:30 AM</button>
+                                    <button type="button" data-jump="10:15" class="quick-jump-btn text-xs font-medium px-2.5 py-1.5 rounded-lg bg-white hover:bg-panera-crustLight border border-stone-200 text-panera-espresso transition cursor-pointer">10:15 AM</button>
+                                    <button type="button" data-jump="10:45" class="quick-jump-btn text-xs font-medium px-2.5 py-1.5 rounded-lg bg-white hover:bg-panera-crustLight border border-stone-200 text-panera-espresso transition cursor-pointer">10:45 AM</button>
+                                    <button type="button" data-jump="13:00" class="quick-jump-btn text-xs font-medium px-2.5 py-1.5 rounded-lg bg-white hover:bg-panera-crustLight border border-stone-200 text-panera-espresso transition cursor-pointer">1:00 PM</button>
+                                    <button type="button" data-jump="20:30" class="quick-jump-btn text-xs font-medium px-2.5 py-1.5 rounded-lg bg-white hover:bg-panera-crustLight border border-stone-200 text-panera-espresso transition cursor-pointer">8:30 PM</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-5 pt-4 border-t border-stone-200/80 text-xs text-panera-muted flex items-center justify-between">
+                        <span>Checked Time:</span>
+                        <span id="checked-clock-readout" class="font-bold text-panera-espresso">Wednesday, 7:57 AM</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Meal Period Schedule Cards -->
+        <section aria-label="Meal Period Schedules">
+            <div class="mb-4">
+                <h2 class="font-serif text-2xl font-bold text-panera-espresso">Daily Menu &amp; Meal Periods</h2>
+                <p class="text-sm text-panera-muted">Panera transitions from hot breakfast items to full soup, salad &amp; sandwich service mid-morning.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- Breakfast Card -->
+                <div id="card-breakfast" class="bg-white rounded-2xl p-6 border-2 border-stone-200/90 shadow-sm transition-all relative overflow-hidden">
+                    <div class="flex items-start justify-between gap-3 mb-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-xl bg-panera-crustLight text-panera-crust flex items-center justify-center shrink-0">
+                                <!-- Sunrise / Croissant icon -->
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 2v4"/>
+                                    <path d="m4.93 10.93 1.41 1.41"/>
+                                    <path d="M2 18h2"/>
+                                    <path d="M20 18h2"/>
+                                    <path d="m19.07 10.93-1.41 1.41"/>
+                                    <path d="M22 22H2"/>
+                                    <path d="m8 6 4-4 4 4"/>
+                                    <path d="M16 18a4 4 0 0 0-8 0"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-serif text-xl font-bold text-panera-espresso">Breakfast Hours</h3>
+                                <p class="text-xs font-medium text-panera-muted">Hot Egg Sandwiches, Soufflés &amp; Oatmeal</p>
+                            </div>
+                        </div>
+                        <span id="badge-breakfast" class="hidden text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-panera-crust text-panera-espresso">Active Now</span>
+                    </div>
+
+                    <div class="bg-panera-cream rounded-xl p-4 mb-4 space-y-2 border border-stone-200/70">
+                        <div class="flex justify-between items-center text-sm">
+                            <span class="font-semibold text-panera-espresso">Monday – Friday:</span>
+                            <span class="font-bold text-panera-green" id="card-bfast-weekday">6:00 AM – 10:30 AM</span>
+                        </div>
+                        <div class="flex justify-between items-center text-sm">
+                            <span class="font-semibold text-panera-espresso">Saturday – Sunday:</span>
+                            <span class="font-bold text-panera-green" id="card-bfast-weekend">Open – 11:00 AM</span>
+                        </div>
+                    </div>
+
+                    <p class="text-xs sm:text-sm text-panera-muted leading-relaxed">
+                        <strong class="text-panera-espresso">Good to know:</strong> Hot breakfast sandwiches, wraps, and four-cheese soufflés stop being served promptly at <span class="font-semibold text-panera-espresso">10:30 AM</span> on weekdays (<span class="font-semibold text-panera-espresso">11:00 AM</span> on weekends). Freshly baked bagels, pastries, muffins, and barista coffee remain available <strong class="text-panera-green">all day long</strong> until close.
+                    </p>
+                </div>
+
+                <!-- Lunch & Dinner Card -->
+                <div id="card-lunch" class="bg-white rounded-2xl p-6 border-2 border-stone-200/90 shadow-sm transition-all relative overflow-hidden">
+                    <div class="flex items-start justify-between gap-3 mb-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-11 h-11 rounded-xl bg-panera-greenLight text-panera-green flex items-center justify-center shrink-0">
+                                <!-- Soup Bowl / Utensils icon -->
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z"/>
+                                    <path d="M7 21h10"/>
+                                    <path d="M19.5 12 22 6"/>
+                                    <path d="M16.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.73 1.62"/>
+                                    <path d="M11.25 3c.27.1.8.53.74 1.36-.05.83-.93 1.2-.98 2.02-.06.78.33 1.24.72 1.62"/>
+                                    <path d="M6.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.74 1.62"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-serif text-xl font-bold text-panera-espresso">Lunch &amp; Dinner Hours</h3>
+                                <p class="text-xs font-medium text-panera-muted">You Pick Two, Soups, Salads, Mac &amp; Sandwiches</p>
+                            </div>
+                        </div>
+                        <span id="badge-lunch" class="hidden text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-panera-green text-white">Active Now</span>
+                    </div>
+
+                    <div class="bg-panera-cream rounded-xl p-4 mb-4 space-y-2 border border-stone-200/70">
+                        <div class="flex justify-between items-center text-sm">
+                            <span class="font-semibold text-panera-espresso">Monday – Friday:</span>
+                            <span class="font-bold text-panera-green" id="card-lunch-weekday">10:30 AM – 9:00 PM</span>
+                        </div>
+                        <div class="flex justify-between items-center text-sm">
+                            <span class="font-semibold text-panera-espresso">Saturday – Sunday:</span>
+                            <span class="font-bold text-panera-green" id="card-lunch-weekend">11:00 AM – Close</span>
+                        </div>
+                    </div>
+
+                    <p class="text-xs sm:text-sm text-panera-muted leading-relaxed">
+                        <strong class="text-panera-espresso">All-day main menu:</strong> Panera serves the exact same menu for both lunch and dinner. Signature items like Broccoli Cheddar Soup, Fuji Apple Chicken Salad, Toasted Frontega Chicken, and Warm Grain Bowls are available continuously from morning transition until closing.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Weekly Operating Hours Table -->
+        <section aria-label="Weekly Operating Hours" class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-stone-200/90">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+                <div>
+                    <h2 class="font-serif text-2xl font-bold text-panera-espresso">Weekly Cafe Operating Hours</h2>
+                    <p class="text-sm text-panera-muted mt-1" id="table-preset-subtitle">Showing typical hours for a Standard Suburban Cafe.</p>
+                </div>
+                <span class="inline-flex items-center gap-1.5 text-xs font-medium text-amber-800 bg-amber-50 border border-amber-200/80 px-3 py-1.5 rounded-xl">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 shrink-0 text-amber-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"/>
+                        <line x1="12" y1="8" x2="12" y2="12"/>
+                        <line x1="12" y1="16" x2="12.01" y2="16"/>
+                    </svg>
+                    Hours vary by individual franchise &amp; location
+                </span>
+            </div>
+
+            <div class="overflow-x-auto rounded-2xl border border-stone-200">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-panera-sand text-panera-espresso text-xs uppercase tracking-wider border-b border-stone-200">
+                            <th class="py-3.5 px-4 sm:px-6 font-bold">Day</th>
+                            <th class="py-3.5 px-4 sm:px-6 font-bold">Cafe Hours</th>
+                            <th class="py-3.5 px-4 sm:px-6 font-bold hidden sm:table-cell">Breakfast Cutoff</th>
+                            <th class="py-3.5 px-4 sm:px-6 font-bold text-right">Schedule</th>
+                        </tr>
+                    </thead>
+                    <tbody id="weekly-hours-tbody" class="divide-y divide-stone-200/80 text-sm">
+                        <!-- Rows populated dynamically by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Section 5: Helpful FAQ Accordion -->
+        <section aria-label="Frequently Asked Questions" class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-stone-200/90">
+            <h2 class="font-serif text-2xl font-bold text-panera-espresso mb-2">Frequently Asked Questions</h2>
+            <p class="text-sm text-panera-muted mb-6">Everything you need to know about holiday schedules, Unlimited Sip Club, and bakery stock.</p>
+
+            <div class="space-y-3" id="faq-container">
+                <!-- FAQ 1 -->
+                <div class="border border-stone-200 rounded-2xl overflow-hidden bg-panera-cream/40">
+                    <button type="button" class="faq-toggle w-full flex items-center justify-between p-4 sm:p-5 text-left font-bold text-panera-espresso hover:bg-panera-cream transition cursor-pointer" aria-expanded="true">
+                        <span>What are Panera Bread's holiday hours?</span>
+                        <svg class="faq-icon w-5 h-5 text-panera-green transition-transform duration-200 rotate-180 shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-content px-4 sm:px-5 pb-5 text-sm text-panera-muted leading-relaxed">
+                        Most Panera Bread locations are <strong class="text-panera-espresso">closed on Thanksgiving Day and Christmas Day</strong>. On Christmas Eve, New Year's Eve, and Easter Sunday, cafes typically operate on reduced hours (often closing early around 6:00 PM or 7:00 PM). Most locations maintain regular hours on Memorial Day, Labor Day, and July 4th.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="border border-stone-200 rounded-2xl overflow-hidden bg-panera-cream/40">
+                    <button type="button" class="faq-toggle w-full flex items-center justify-between p-4 sm:p-5 text-left font-bold text-panera-espresso hover:bg-panera-cream transition cursor-pointer" aria-expanded="false">
+                        <span>Can I still get bagels, pastries, and Unlimited Sip Club drinks after 10:30 AM?</span>
+                        <svg class="faq-icon w-5 h-5 text-panera-green transition-transform duration-200 shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-content hidden px-4 sm:px-5 pb-5 text-sm text-panera-muted leading-relaxed">
+                        <strong class="text-panera-espresso">Yes!</strong> Only hot egg-based breakfast items (such as bacon/sausage egg &amp; cheese sandwiches, breakfast wraps, and soufflés) stop at 10:30 AM on weekdays (11:00 AM on weekends). Fresh bagels, croissants, cinnamon rolls, muffins, and all <strong class="text-panera-espresso">Unlimited Sip Club</strong> self-serve beverages (drip coffee, iced coffee, teas, and fountain drinks) are available from open until close, subject to daily bakery sell-outs.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="border border-stone-200 rounded-2xl overflow-hidden bg-panera-cream/40">
+                    <button type="button" class="faq-toggle w-full flex items-center justify-between p-4 sm:p-5 text-left font-bold text-panera-espresso hover:bg-panera-cream transition cursor-pointer" aria-expanded="false">
+                        <span>Do Panera Drive-Thru and Rapid Pick-Up lanes share the same hours?</span>
+                        <svg class="faq-icon w-5 h-5 text-panera-green transition-transform duration-200 shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-content hidden px-4 sm:px-5 pb-5 text-sm text-panera-muted leading-relaxed">
+                        At most locations, Drive-Thru and Rapid Pick-Up match the main dining room hours. However, some commuter locations open their Drive-Thru 30 minutes earlier than the dining room, and app/delivery orders typically cut off 15 to 30 minutes before final closing time.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-panera-espresso text-stone-300 py-8 mt-12 border-t border-stone-800">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <div class="text-center sm:text-left">
+                <p class="font-serif text-base font-bold text-white mb-1">Panera Bread Cafe Hours Guide</p>
+                <p class="text-stone-400">Informational schedule reference. Always verify local cafe hours via the official Panera Bread app or website.</p>
+            </div>
+            <a href="https://www.panerabread.com/en-us/cafe-locator.html" target="_blank" rel="noopener noreferrer" 
+               class="px-4 py-2 rounded-xl bg-panera-green hover:bg-panera-greenDark text-white font-semibold transition shrink-0">
+                Official Panera Locator &rarr;
+            </a>
+        </div>
+    </footer>
+
+    <!-- Application Logic -->
+    <script>
+        (function () {
+            // Day Names ordered Sunday (0) through Saturday (6) to match JS Date.getDay()
+            const DAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+            // Display order starting Monday (1) through Sunday (0)
+            const DISPLAY_DAY_ORDER = [1, 2, 3, 4, 5, 6, 0];
+
+            // Store Location Presets (times in minutes from midnight)
+            const LOCATION_PRESETS = {
+                suburban: {
+                    name: 'Standard Suburban Cafe',
+                    description: 'Typical standalone or neighborhood shopping center Panera Bread schedule.',
+                    // Format: { open: mins, close: mins, bfastEnd: mins }
+                    hours: {
+                        1: { open: 360, close: 1260, bfastEnd: 630 }, // Mon: 6:00 AM - 9:00 PM, Bfast 10:30 AM
+                        2: { open: 360, close: 1260, bfastEnd: 630 }, // Tue
+                        3: { open: 360, close: 1260, bfastEnd: 630 }, // Wed
+                        4: { open: 360, close: 1260, bfastEnd: 630 }, // Thu
+                        5: { open: 360, close: 1260, bfastEnd: 630 }, // Fri
+                        6: { open: 360, close: 1260, bfastEnd: 660 }, // Sat: 6:00 AM - 9:00 PM, Bfast 11:00 AM
+                        0: { open: 420, close: 1200, bfastEnd: 660 }  // Sun: 7:00 AM - 8:00 PM, Bfast 11:00 AM
+                    }
+                },
+                drivethru: {
+                    name: 'Early Commuter / Drive-Thru Cafe',
+                    description: 'High-traffic commuter locations with extended morning and evening hours.',
+                    hours: {
+                        1: { open: 330, close: 1290, bfastEnd: 630 }, // Mon: 5:30 AM - 9:30 PM
+                        2: { open: 330, close: 1290, bfastEnd: 630 },
+                        3: { open: 330, close: 1290, bfastEnd: 630 },
+                        4: { open: 330, close: 1290, bfastEnd: 630 },
+                        5: { open: 330, close: 1320, bfastEnd: 630 }, // Fri: 5:30 AM - 10:00 PM
+                        6: { open: 360, close: 1320, bfastEnd: 660 }, // Sat: 6:00 AM - 10:00 PM
+                        0: { open: 390, close: 1260, bfastEnd: 660 }  // Sun: 6:30 AM - 9:00 PM
+                    }
+                },
+                mall: {
+                    name: 'Mall / Urban Center Cafe',
+                    description: 'Locations inside shopping malls or downtown office districts with later openings.',
+                    hours: {
+                        1: { open: 450, close: 1200, bfastEnd: 630 }, // Mon: 7:30 AM - 8:00 PM
+                        2: { open: 450, close: 1200, bfastEnd: 630 },
+                        3: { open: 450, close: 1200, bfastEnd: 630 },
+                        4: { open: 450, close: 1200, bfastEnd: 630 },
+                        5: { open: 450, close: 1260, bfastEnd: 630 }, // Fri: 7:30 AM - 9:00 PM
+                        6: { open: 480, close: 1260, bfastEnd: 660 }, // Sat: 8:00 AM - 9:00 PM
+                        0: { open: 510, close: 1140, bfastEnd: 660 }  // Sun: 8:30 AM - 7:00 PM
+                    }
+                }
+            };
+
+            // State
+            let currentPresetKey = 'suburban';
+            let isSimulated = false;
+            let simulatedDay = new Date().getDay();
+            let simulatedMinutes = new Date().getHours() * 60 + new Date().getMinutes();
+
+            // DOM References
+            const simDaySelect = document.getElementById('sim-day');
+            const simTimeInput = document.getElementById('sim-time');
+            const resetLiveBtn = document.getElementById('reset-live-btn');
+            const modeBadge = document.getElementById('mode-badge');
+            const activePresetLabel = document.getElementById('active-preset-label');
+            const statusDot = document.getElementById('status-indicator-dot');
+            const statusHeadline = document.getElementById('status-headline');
+            const statusSubtext = document.getElementById('status-subtext');
+            const countdownLabel = document.getElementById('countdown-label');
+            const countdownValue = document.getElementById('countdown-value');
+            const countdownDetail = document.getElementById('countdown-detail');
+            const todayHoursValue = document.getElementById('today-hours-value');
+            const selectedDayDisplay = document.getElementById('selected-day-display');
+            const checkedClockReadout = document.getElementById('checked-clock-readout');
+            const weeklyHoursTbody = document.getElementById('weekly-hours-tbody');
+            const tablePresetSubtitle = document.getElementById('table-preset-subtitle');
+
+            // Meal period cards
+            const cardBreakfast = document.getElementById('card-breakfast');
+            const cardLunch = document.getElementById('card-lunch');
+            const badgeBreakfast = document.getElementById('badge-breakfast');
+            const badgeLunch = document.getElementById('badge-lunch');
+            const cardBfastWeekday = document.getElementById('card-bfast-weekday');
+            const cardBfastWeekend = document.getElementById('card-bfast-weekend');
+            const cardLunchWeekday = document.getElementById('card-lunch-weekday');
+            const cardLunchWeekend = document.getElementById('card-lunch-weekend');
+
+            // Formatting Helpers
+            function formatMinutesTo12Hr(totalMins) {
+                const normalized = ((totalMins % 1440) + 1440) % 1440;
+                const hrs24 = Math.floor(normalized / 60);
+                const mins = normalized % 60;
+                const period = hrs24 >= 12 ? 'PM' : 'AM';
+                const hrs12 = hrs24 % 12 === 0 ? 12 : hrs24 % 12;
+                return `${hrs12}:${mins.toString().padStart(2, '0')} ${period}`;
+            }
+
+            function formatMinutesTo24HrInput(totalMins) {
+                const hrs = Math.floor(totalMins / 60).toString().padStart(2, '0');
+                const mins = (totalMins % 60).toString().padStart(2, '0');
+                return `${hrs}:${mins}`;
+            }
+
+            function formatDuration(diffMins) {
+                if (diffMins <= 0) return 'Less than 1 min';
+                const hrs = Math.floor(diffMins / 60);
+                const mins = diffMins % 60;
+                if (hrs === 0) return `${mins} min${mins !== 1 ? 's' : ''}`;
+                if (mins === 0) return `${hrs} hr${hrs !== 1 ? 's' : ''}`;
+                return `${hrs} hr${hrs !== 1 ? 's' : ''} ${mins} min${mins !== 1 ? 's' : ''}`;
+            }
+
+            // Core UI Update Function
+            function updateDashboard() {
+                // Sync with live clock if not in simulator mode
+                if (!isSimulated) {
+                    const now = new Date();
+                    simulatedDay = now.getDay();
+                    simulatedMinutes = now.getHours() * 60 + now.getMinutes();
+                    simDaySelect.value = String(simulatedDay);
+                    simTimeInput.value = formatMinutesTo24HrInput(simulatedMinutes);
+                }
+
+                const preset = LOCATION_PRESETS[currentPresetKey];
+                const daySchedule = preset.hours[simulatedDay];
+                const dayName = DAY_NAMES[simulatedDay];
+                const isWeekend = (simulatedDay === 0 || simulatedDay === 6);
+
+                // Update header & mode badges
+                activePresetLabel.textContent = preset.name;
+                tablePresetSubtitle.textContent = `Showing typical hours for: ${preset.name}.`;
+                selectedDayDisplay.textContent = `${dayName}${isWeekend ? ' (Weekend)' : ' (Weekday)'}`;
+                checkedClockReadout.textContent = `${dayName}, ${formatMinutesTo12Hr(simulatedMinutes)}`;
+                todayHoursValue.textContent = `${formatMinutesTo12Hr(daySchedule.open)} – ${formatMinutesTo12Hr(daySchedule.close)}`;
+
+                if (isSimulated) {
+                    modeBadge.className = 'inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-amber-100 text-amber-900 border border-amber-300';
+                    modeBadge.innerHTML = `<span class="w-2 h-2 rounded-full bg-amber-600"></span> Simulated Time Preview`;
+                    resetLiveBtn.classList.remove('hidden');
+                } else {
+                    modeBadge.className = 'inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-panera-greenLight text-panera-green';
+                    modeBadge.innerHTML = `<span class="w-2 h-2 rounded-full bg-panera-green animate-pulse"></span> Live Local Time`;
+                    resetLiveBtn.classList.add('hidden');
+                }
+
+                // Update Meal Period Cards text for current preset
+                const monSched = preset.hours[1];
+                const satSched = preset.hours[6];
+                cardBfastWeekday.textContent = `${formatMinutesTo12Hr(monSched.open)} – ${formatMinutesTo12Hr(monSched.bfastEnd)}`;
+                cardBfastWeekend.textContent = `${formatMinutesTo12Hr(satSched.open)} – ${formatMinutesTo12Hr(satSched.bfastEnd)}`;
+                cardLunchWeekday.textContent = `${formatMinutesTo12Hr(monSched.bfastEnd)} – ${formatMinutesTo12Hr(monSched.close)}`;
+                cardLunchWeekend.textContent = `${formatMinutesTo12Hr(satSched.bfastEnd)} – Close`;
+
+                // Reset meal card highlights
+                cardBreakfast.classList.remove('border-panera-crust', 'ring-2', 'ring-panera-crust/30');
+                cardBreakfast.classList.add('border-stone-200/90');
+                badgeBreakfast.classList.add('hidden');
+
+                cardLunch.classList.remove('border-panera-green', 'ring-2', 'ring-panera-green/30');
+                cardLunch.classList.add('border-stone-200/90');
+                badgeLunch.classList.add('hidden');
+
+                // Determine Open/Closed & Meal Period
+                if (simulatedMinutes >= daySchedule.open && simulatedMinutes < daySchedule.close) {
+                    // CAFE IS OPEN
+                    statusDot.className = 'w-4 h-4 rounded-full bg-emerald-600 ring-4 ring-emerald-100 shrink-0';
+                    statusHeadline.textContent = 'Open Now';
+                    statusHeadline.className = 'font-serif text-3xl sm:text-4xl font-bold text-panera-espresso tracking-tight';
+
+                    if (simulatedMinutes < daySchedule.bfastEnd) {
+                        // BREAKFAST PERIOD
+                        const minsUntilBfastEnds = daySchedule.bfastEnd - simulatedMinutes;
+                        statusSubtext.textContent = 'Serving Breakfast Menu (Soufflés, Sandwiches & Bakery)';
+                        statusSubtext.className = 'text-base sm:text-lg font-semibold text-amber-800 mb-6';
+
+                        countdownLabel.textContent = 'Hot Breakfast Ends In';
+                        countdownValue.textContent = formatDuration(minsUntilBfastEnds);
+                        countdownDetail.textContent = `Lunch & Dinner begins at ${formatMinutesTo12Hr(daySchedule.bfastEnd)}`;
+
+                        // Highlight Breakfast Card
+                        cardBreakfast.classList.remove('border-stone-200/90');
+                        cardBreakfast.classList.add('border-panera-crust', 'ring-2', 'ring-panera-crust/30');
+                        badgeBreakfast.classList.remove('hidden');
+                    } else {
+                        // LUNCH & DINNER PERIOD
+                        const minsUntilClose = daySchedule.close - simulatedMinutes;
+                        statusSubtext.textContent = 'Serving Lunch & Dinner Menu (Soups, Salads, Sandwiches & Bakery)';
+                        statusSubtext.className = 'text-base sm:text-lg font-semibold text-panera-green mb-6';
+
+                        countdownLabel.textContent = 'Cafe Closes In';
+                        countdownValue.textContent = formatDuration(minsUntilClose);
+                        countdownDetail.textContent = `Closing tonight at ${formatMinutesTo12Hr(daySchedule.close)}`;
+
+                        // Highlight Lunch Card
+                        cardLunch.classList.remove('border-stone-200/90');
+                        cardLunch.classList.add('border-panera-green', 'ring-2', 'ring-panera-green/30');
+                        badgeLunch.classList.remove('hidden');
+                    }
+                } else {
+                    // CAFE IS CLOSED
+                    statusDot.className = 'w-4 h-4 rounded-full bg-rose-600 ring-4 ring-rose-100 shrink-0';
+                    statusHeadline.textContent = 'Closed Now';
+                    statusHeadline.className = 'font-serif text-3xl sm:text-4xl font-bold text-rose-950 tracking-tight';
+
+                    if (simulatedMinutes < daySchedule.open) {
+                        // Before opening today
+                        const minsUntilOpen = daySchedule.open - simulatedMinutes;
+                        statusSubtext.textContent = `Opens today at ${formatMinutesTo12Hr(daySchedule.open)} for Breakfast`;
+                        statusSubtext.className = 'text-base sm:text-lg font-medium text-panera-muted mb-6';
+
+                        countdownLabel.textContent = 'Opens In';
+                        countdownValue.textContent = formatDuration(minsUntilOpen);
+                        countdownDetail.textContent = `Breakfast served until ${formatMinutesTo12Hr(daySchedule.bfastEnd)}`;
+                    } else {
+                        // After closing tonight -> calculate time until tomorrow's opening
+                        const tomorrowDay = (simulatedDay + 1) % 7;
+                        const tomorrowSchedule = preset.hours[tomorrowDay];
+                        const minsUntilMidnight = 1440 - simulatedMinutes;
+                        const minsUntilTomorrowOpen = minsUntilMidnight + tomorrowSchedule.open;
+
+                        statusSubtext.textContent = `Closed for the night • Reopens ${DAY_NAMES[tomorrowDay]} at ${formatMinutesTo12Hr(tomorrowSchedule.open)}`;
+                        statusSubtext.className = 'text-base sm:text-lg font-medium text-panera-muted mb-6';
+
+                        countdownLabel.textContent = `Opens ${DAY_NAMES[tomorrowDay]} In`;
+                        countdownValue.textContent = formatDuration(minsUntilTomorrowOpen);
+                        countdownDetail.textContent = `${DAY_NAMES[tomorrowDay]} hours: ${formatMinutesTo12Hr(tomorrowSchedule.open)} – ${formatMinutesTo12Hr(tomorrowSchedule.close)}`;
+                    }
+                }
+
+                renderWeeklyTable();
+            }
+
+            // Render Weekly Operating Hours Table
+            function renderWeeklyTable() {
+                const preset = LOCATION_PRESETS[currentPresetKey];
+                weeklyHoursTbody.innerHTML = '';
+
+                DISPLAY_DAY_ORDER.forEach((dayIdx) => {
+                    const sched = preset.hours[dayIdx];
+                    const isSelectedDay = (dayIdx === simulatedDay);
+                    const tr = document.createElement('tr');
+
+                    tr.className = isSelectedDay
+                        ? 'bg-panera-greenLight/80 font-semibold text-panera-espresso transition-colors'
+                        : 'hover:bg-panera-cream/70 text-panera-espresso transition-colors';
+
+                    const badgeHtml = isSelectedDay
+                        ? `<span class="inline-flex items-center gap-1 text-xs font-bold px-2.5 py-0.5 rounded-full bg-panera-green text-white">Selected</span>`
+                        : `<span class="text-xs text-panera-muted">${(dayIdx === 0 || dayIdx === 6) ? 'Weekend' : 'Weekday'}</span>`;
+
+                    tr.innerHTML = `
+                        <td class="py-3.5 px-4 sm:px-6 flex items-center gap-2">
+                            ${isSelectedDay ? '<span class="w-2 h-2 rounded-full bg-panera-green shrink-0"></span>' : ''}
+                            <span>${DAY_NAMES[dayIdx]}</span>
+                        </td>
+                        <td class="py-3.5 px-4 sm:px-6 font-medium">
+                            ${formatMinutesTo12Hr(sched.open)} – ${formatMinutesTo12Hr(sched.close)}
+                        </td>
+                        <td class="py-3.5 px-4 sm:px-6 text-panera-muted hidden sm:table-cell">
+                            ${formatMinutesTo12Hr(sched.bfastEnd)}
+                        </td>
+                        <td class="py-3.5 px-4 sm:px-6 text-right">
+                            ${badgeHtml}
+                        </td>
+                    `;
+
+                    // Allow clicking a row to inspect that day
+                    tr.style.cursor = 'pointer';
+                    tr.title = `Click to check ${DAY_NAMES[dayIdx]} hours`;
+                    tr.addEventListener('click', () => {
+                        isSimulated = true;
+                        simulatedDay = dayIdx;
+                        simDaySelect.value = String(dayIdx);
+                        updateDashboard();
+                    });
+
+                    weeklyHoursTbody.appendChild(tr);
+                });
+            }
+
+            // Event Listeners: Preset Switcher
+            document.querySelectorAll('.preset-btn').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    currentPresetKey = btn.dataset.preset;
+                    document.querySelectorAll('.preset-btn').forEach((b) => {
+                        if (b.dataset.preset === currentPresetKey) {
+                            b.className = 'preset-btn text-left px-4 py-3 rounded-xl border-2 transition-all cursor-pointer border-panera-green bg-panera-greenLight/70';
+                        } else {
+                            b.className = 'preset-btn text-left px-4 py-3 rounded-xl border-2 transition-all cursor-pointer border-stone-200 bg-panera-cream hover:border-panera-crust';
+                        }
+                    });
+                    updateDashboard();
+                });
+            });
+
+            // Event Listeners: Day & Time Simulator Controls
+            simDaySelect.addEventListener('change', (e) => {
+                isSimulated = true;
+                simulatedDay = parseInt(e.target.value, 10);
+                updateDashboard();
+            });
+
+            simTimeInput.addEventListener('input', (e) => {
+                if (!e.target.value) return;
+                const [hrsStr, minsStr] = e.target.value.split(':');
+                const hrs = parseInt(hrsStr, 10);
+                const mins = parseInt(minsStr, 10);
+                if (!isNaN(hrs) && !isNaN(mins)) {
+                    isSimulated = true;
+                    simulatedMinutes = hrs * 60 + mins;
+                    updateDashboard();
+                }
+            });
+
+            // Quick Jump Time Buttons
+            document.querySelectorAll('.quick-jump-btn').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const timeStr = btn.dataset.jump;
+                    const [hrsStr, minsStr] = timeStr.split(':');
+                    isSimulated = true;
+                    simulatedMinutes = parseInt(hrsStr, 10) * 60 + parseInt(minsStr, 10);
+                    simTimeInput.value = timeStr;
+                    updateDashboard();
+                });
+            });
+
+            // Reset to Live Time
+            resetLiveBtn.addEventListener('click', () => {
+                isSimulated = false;
+                updateDashboard();
+            });
+
+            // FAQ Accordion Logic
+            document.querySelectorAll('.faq-toggle').forEach((toggle) => {
+                toggle.addEventListener('click', () => {
+                    const content = toggle.nextElementSibling;
+                    const icon = toggle.querySelector('.faq-icon');
+                    const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
+
+                    toggle.setAttribute('aria-expanded', String(!isExpanded));
+                    content.classList.toggle('hidden');
+                    icon.classList.toggle('rotate-180');
+                });
+            });
+
+            // Initialize on load and refresh live clock every 30 seconds
+            window.addEventListener('load', () => {
+                updateDashboard();
+                setInterval(() => {
+                    if (!isSimulated) {
+                        updateDashboard();
+                    }
+                }, 30000);
+            });
+        })();
+    </script>
+</body>
+</html>

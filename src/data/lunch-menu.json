@@ -1,0 +1,2462 @@
+{
+  "items": [
+    {
+      "id": "sand-bravo",
+      "name": "Bacon Turkey Bravo® on Tomato Basil",
+      "category": "Sandwiches",
+      "bread": "Tomato Basil Miche",
+      "description": "Oven-roasted turkey breast, applewood-smoked bacon, smoked Gouda, emerald greens, vine-ripened tomatoes, and signature Bravo sauce.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich",
+          "cal": 430,
+          "fatCal": 180,
+          "fat": 20,
+          "satFat": 7,
+          "transFat": 0,
+          "chol": 70,
+          "sodium": 1210,
+          "carb": 40,
+          "fiber": 3,
+          "sugar": 7,
+          "protein": 24
+        },
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 860,
+          "fatCal": 360,
+          "fat": 39,
+          "satFat": 13,
+          "transFat": 0.5,
+          "chol": 140,
+          "sodium": 2430,
+          "carb": 80,
+          "fiber": 6,
+          "sugar": 14,
+          "protein": 47
+        }
+      }
+    },
+    {
+      "id": "sand-frontega",
+      "name": "Toasted Frontega Chicken on Black Pepper Focaccia",
+      "category": "Sandwiches",
+      "bread": "Black Pepper Focaccia",
+      "description": "Smoked pulled chicken, fresh mozzarella, vine-ripened tomatoes, red onions, basil, and chipotle aioli toasted on Black Pepper Focaccia.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich",
+          "cal": 430,
+          "fatCal": 170,
+          "fat": 19,
+          "satFat": 5,
+          "transFat": 0,
+          "chol": 70,
+          "sodium": 1220,
+          "carb": 43,
+          "fiber": 2,
+          "sugar": 3,
+          "protein": 20
+        },
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 860,
+          "fatCal": 350,
+          "fat": 39,
+          "satFat": 11,
+          "transFat": 0.5,
+          "chol": 145,
+          "sodium": 2430,
+          "carb": 87,
+          "fiber": 4,
+          "sugar": 7,
+          "protein": 40
+        }
+      }
+    },
+    {
+      "id": "sand-chipotle-avo",
+      "name": "Chipotle Chicken Avo Melt on Black Pepper Focaccia",
+      "category": "Sandwiches",
+      "bread": "Black Pepper Focaccia Round",
+      "description": "Smoked pulled chicken, aged white cheddar, fresh avocado, cilantro, pickled red onions, and chipotle aioli.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich",
+          "cal": 500,
+          "fatCal": 240,
+          "fat": 26,
+          "satFat": 7,
+          "transFat": 0,
+          "chol": 80,
+          "sodium": 1270,
+          "carb": 45,
+          "fiber": 3,
+          "sugar": 3,
+          "protein": 21
+        },
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 1000,
+          "fatCal": 470,
+          "fat": 52,
+          "satFat": 15,
+          "transFat": 1,
+          "chol": 160,
+          "sodium": 2550,
+          "carb": 90,
+          "fiber": 7,
+          "sugar": 6,
+          "protein": 43
+        }
+      }
+    },
+    {
+      "id": "sand-cbr",
+      "name": "Chicken Bacon Rancher on Black Pepper Focaccia",
+      "category": "Sandwiches",
+      "bread": "Black Pepper Focaccia",
+      "description": "Grilled chicken, applewood-smoked bacon, aged white cheddar, and creamy farmhouse ranch dressing.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich",
+          "cal": 510,
+          "fatCal": 230,
+          "fat": 26,
+          "satFat": 8,
+          "transFat": 0,
+          "chol": 85,
+          "sodium": 1220,
+          "carb": 44,
+          "fiber": 2,
+          "sugar": 3,
+          "protein": 26
+        },
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 1010,
+          "fatCal": 460,
+          "fat": 51,
+          "satFat": 16,
+          "transFat": 1,
+          "chol": 175,
+          "sodium": 2440,
+          "carb": 87,
+          "fiber": 3,
+          "sugar": 6,
+          "protein": 52
+        }
+      }
+    },
+    {
+      "id": "sand-cheesesteak",
+      "name": "Ciabatta Cheesesteak on Ciabatta",
+      "category": "Sandwiches",
+      "bread": "Artisan Ciabatta",
+      "description": "Marinated thinly sliced steak, provolone cheese, caramelized onions, sautéed peppers, and garlic aioli on Artisan Ciabatta.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich",
+          "cal": 580,
+          "fatCal": 240,
+          "fat": 27,
+          "satFat": 8,
+          "transFat": 0,
+          "chol": 70,
+          "sodium": 1040,
+          "carb": 58,
+          "fiber": 3,
+          "sugar": 7,
+          "protein": 26
+        },
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 1160,
+          "fatCal": 490,
+          "fat": 54,
+          "satFat": 16,
+          "transFat": 0,
+          "chol": 145,
+          "sodium": 2090,
+          "carb": 117,
+          "fiber": 5,
+          "sugar": 13,
+          "protein": 52
+        }
+      }
+    },
+    {
+      "id": "sand-italiano",
+      "name": "Toasted Italiano on Baguette",
+      "category": "Sandwiches",
+      "bread": "French Baguette",
+      "description": "Black Forest ham, soppressata, provolone, romaine, red onion, pepperoncini, and Greek dressing on a crusty French Baguette.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich",
+          "cal": 670,
+          "fatCal": 290,
+          "fat": 32,
+          "satFat": 10,
+          "transFat": 0,
+          "chol": 80,
+          "sodium": 2060,
+          "carb": 65,
+          "fiber": 3,
+          "sugar": 3,
+          "protein": 29
+        },
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 1330,
+          "fatCal": 580,
+          "fat": 64,
+          "satFat": 20,
+          "transFat": 0,
+          "chol": 160,
+          "sodium": 4110,
+          "carb": 130,
+          "fiber": 5,
+          "sugar": 6,
+          "protein": 58
+        }
+      }
+    },
+    {
+      "id": "sand-med-veggie",
+      "name": "Mediterranean Veggie on Tomato Basil",
+      "category": "Sandwiches",
+      "bread": "Tomato Basil Miche",
+      "description": "Zesty sweet Peppadew™ piquant peppers, feta, cucumbers, emerald greens, vine-ripened tomatoes, red onions, and cilantro hummus.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich",
+          "cal": 260,
+          "fatCal": 60,
+          "fat": 7,
+          "satFat": 2,
+          "transFat": 0,
+          "chol": 10,
+          "sodium": 630,
+          "carb": 41,
+          "fiber": 4,
+          "sugar": 6,
+          "protein": 9
+        },
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 520,
+          "fatCal": 130,
+          "fat": 14,
+          "satFat": 4,
+          "transFat": 0,
+          "chol": 15,
+          "sodium": 1260,
+          "carb": 82,
+          "fiber": 8,
+          "sugar": 13,
+          "protein": 18
+        }
+      }
+    },
+    {
+      "id": "sand-cran-walnut",
+      "name": "Cranberry Walnut Chicken Salad on Country Rustic",
+      "category": "Sandwiches",
+      "bread": "Country Rustic Sourdough",
+      "description": "Diced chicken breast tossed with sweet dried cranberries, crunchy walnuts, celery, and mayonnaise with emerald greens and tomatoes.",
+      "vegetarian": false,
+      "nutFree": false,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich",
+          "cal": 350,
+          "fatCal": 150,
+          "fat": 16,
+          "satFat": 2,
+          "transFat": 0,
+          "chol": 40,
+          "sodium": 490,
+          "carb": 34,
+          "fiber": 2,
+          "sugar": 6,
+          "protein": 16
+        },
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 690,
+          "fatCal": 300,
+          "fat": 33,
+          "satFat": 3.5,
+          "transFat": 0,
+          "chol": 80,
+          "sodium": 970,
+          "carb": 68,
+          "fiber": 5,
+          "sugar": 12,
+          "protein": 32
+        }
+      }
+    },
+    {
+      "id": "sand-chicken-avo-blt",
+      "name": "Grilled Chicken & Avo BLT on Country Rustic Sourdough",
+      "category": "Sandwiches",
+      "bread": "Country Rustic Sourdough",
+      "description": "Grilled chicken breast, applewood-smoked bacon, fresh avocado, emerald greens, vine-ripened tomatoes, and garlic aioli.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich",
+          "cal": 470,
+          "fatCal": 250,
+          "fat": 27,
+          "satFat": 8,
+          "transFat": 0,
+          "chol": 90,
+          "sodium": 870,
+          "carb": 33,
+          "fiber": 3,
+          "sugar": 2,
+          "protein": 24
+        },
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 940,
+          "fatCal": 490,
+          "fat": 55,
+          "satFat": 16,
+          "transFat": 0,
+          "chol": 185,
+          "sodium": 1750,
+          "carb": 67,
+          "fiber": 7,
+          "sugar": 4,
+          "protein": 48
+        }
+      }
+    },
+    {
+      "id": "sand-bbq-chicken",
+      "name": "Smokehouse BBQ Chicken on Artisan Ciabatta",
+      "category": "Sandwiches",
+      "bread": "Artisan Ciabatta",
+      "description": "Smoked pulled chicken, aged white cheddar, frizzled onions, and tangy apple cider vinegar BBQ sauce.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich",
+          "cal": 410,
+          "fatCal": 100,
+          "fat": 11,
+          "satFat": 5,
+          "transFat": 0,
+          "chol": 70,
+          "sodium": 1200,
+          "carb": 56,
+          "fiber": 2,
+          "sugar": 7,
+          "protein": 22
+        },
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 820,
+          "fatCal": 190,
+          "fat": 21,
+          "satFat": 10,
+          "transFat": 0,
+          "chol": 140,
+          "sodium": 2390,
+          "carb": 113,
+          "fiber": 4,
+          "sugar": 14,
+          "protein": 45
+        }
+      }
+    },
+    {
+      "id": "sand-spicy-fiesta",
+      "name": "Spicy Fiesta Chicken on Ciabatta",
+      "category": "Sandwiches",
+      "bread": "Artisan Ciabatta",
+      "description": "Grilled chicken, aged white cheddar, roasted corn, pickled red onions, cilantro, and spicy green chile salsa verde.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich",
+          "cal": 470,
+          "fatCal": 140,
+          "fat": 16,
+          "satFat": 8,
+          "transFat": 0,
+          "chol": 80,
+          "sodium": 990,
+          "carb": 56,
+          "fiber": 3,
+          "sugar": 4,
+          "protein": 26
+        },
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 940,
+          "fatCal": 290,
+          "fat": 32,
+          "satFat": 16,
+          "transFat": 0.5,
+          "chol": 160,
+          "sodium": 1970,
+          "carb": 112,
+          "fiber": 6,
+          "sugar": 8,
+          "protein": 51
+        }
+      }
+    },
+    {
+      "id": "sand-caprese",
+      "name": "Toasted Caprese Focaccia",
+      "category": "Sandwiches",
+      "bread": "Black Pepper Focaccia",
+      "description": "Fresh mozzarella, vine-ripened tomatoes, fresh basil, emerald greens, creamy basil pesto, and sweet balsamic glaze.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich",
+          "cal": 370,
+          "fatCal": 120,
+          "fat": 13,
+          "satFat": 7,
+          "transFat": 0,
+          "chol": 30,
+          "sodium": 740,
+          "carb": 48,
+          "fiber": 2,
+          "sugar": 7,
+          "protein": 15
+        },
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 740,
+          "fatCal": 240,
+          "fat": 27,
+          "satFat": 15,
+          "transFat": 0.5,
+          "chol": 60,
+          "sodium": 1480,
+          "carb": 96,
+          "fiber": 4,
+          "sugar": 15,
+          "protein": 30
+        }
+      }
+    },
+    {
+      "id": "sand-french-dipper",
+      "name": "French Ciabatta Dipper",
+      "category": "Sandwiches",
+      "bread": "Artisan Ciabatta",
+      "description": "Marinated thinly sliced steak, provolone cheese, and garlic aioli on Artisan Ciabatta served with a rich Bistro French Onion dipping cup.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich + Dipper",
+          "cal": 640,
+          "fatCal": 270,
+          "fat": 30,
+          "satFat": 10,
+          "transFat": 0,
+          "chol": 100,
+          "sodium": 1720,
+          "carb": 61,
+          "fiber": 2,
+          "sugar": 7,
+          "protein": 34
+        },
+        "Whole": {
+          "serving": "1 Sandwich + Dipper",
+          "cal": 1240,
+          "fatCal": 520,
+          "fat": 58,
+          "satFat": 20,
+          "transFat": 0.5,
+          "chol": 195,
+          "sodium": 2960,
+          "carb": 114,
+          "fiber": 4,
+          "sugar": 9,
+          "protein": 66
+        }
+      }
+    },
+    {
+      "id": "sand-chicken-pesto-dipper",
+      "name": "Chicken Pesto Ciabatta Dipper",
+      "category": "Sandwiches",
+      "bread": "Artisan Ciabatta",
+      "description": "Grilled chicken, fresh mozzarella, and creamy basil pesto on Artisan Ciabatta served with a warm Creamy Tomato Soup dipper.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich + Dipper",
+          "cal": 560,
+          "fatCal": 190,
+          "fat": 21,
+          "satFat": 13,
+          "transFat": 0,
+          "chol": 90,
+          "sodium": 1460,
+          "carb": 61,
+          "fiber": 3,
+          "sugar": 7,
+          "protein": 30
+        },
+        "Whole": {
+          "serving": "1 Sandwich + Dipper",
+          "cal": 1010,
+          "fatCal": 320,
+          "fat": 35,
+          "satFat": 21,
+          "transFat": 0,
+          "chol": 170,
+          "sodium": 2570,
+          "carb": 114,
+          "fiber": 5,
+          "sugar": 9,
+          "protein": 59
+        }
+      }
+    },
+    {
+      "id": "sand-tuna",
+      "name": "Tuna Salad on Country Rustic Sourdough",
+      "category": "Sandwiches",
+      "bread": "Country Rustic Sourdough",
+      "description": "Special recipe tuna salad with emerald greens, vine-ripened tomatoes, and red onions on Country Rustic Sourdough.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich",
+          "cal": 300,
+          "fatCal": 130,
+          "fat": 14,
+          "satFat": 2.5,
+          "transFat": 0,
+          "chol": 25,
+          "sodium": 600,
+          "carb": 30,
+          "fiber": 2,
+          "sugar": 2,
+          "protein": 12
+        },
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 590,
+          "fatCal": 260,
+          "fat": 29,
+          "satFat": 4.5,
+          "transFat": 0,
+          "chol": 50,
+          "sodium": 1200,
+          "carb": 60,
+          "fiber": 4,
+          "sugar": 5,
+          "protein": 24
+        }
+      }
+    },
+    {
+      "id": "sand-turkey-cheddar",
+      "name": "Turkey & Cheddar on Country Rustic Sourdough",
+      "category": "Sandwiches",
+      "bread": "Country Rustic Sourdough",
+      "description": "Oven-roasted turkey breast, aged white cheddar, emerald greens, vine-ripened tomatoes, red onions, and signature sauce.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich",
+          "cal": 420,
+          "fatCal": 210,
+          "fat": 24,
+          "satFat": 6,
+          "transFat": 0,
+          "chol": 60,
+          "sodium": 1060,
+          "carb": 31,
+          "fiber": 2,
+          "sugar": 3,
+          "protein": 20
+        },
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 840,
+          "fatCal": 430,
+          "fat": 47,
+          "satFat": 12,
+          "transFat": 0,
+          "chol": 125,
+          "sodium": 2110,
+          "carb": 62,
+          "fiber": 3,
+          "sugar": 7,
+          "protein": 40
+        }
+      }
+    },
+    {
+      "id": "sand-grilled-cheese",
+      "name": "Grilled Cheese on Classic White Loaf",
+      "category": "Sandwiches",
+      "bread": "Classic White Loaf",
+      "description": "Thick-sliced Classic White Loaf grilled golden brown with a melty blend of American and aged white cheddar cheeses.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Sandwich",
+          "cal": 400,
+          "fatCal": 190,
+          "fat": 21,
+          "satFat": 13,
+          "transFat": 0.5,
+          "chol": 60,
+          "sodium": 1270,
+          "carb": 37,
+          "fiber": 3,
+          "sugar": 8,
+          "protein": 16
+        },
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 810,
+          "fatCal": 380,
+          "fat": 42,
+          "satFat": 26,
+          "transFat": 1.5,
+          "chol": 120,
+          "sodium": 2540,
+          "carb": 74,
+          "fiber": 5,
+          "sugar": 16,
+          "protein": 32
+        }
+      }
+    },
+    {
+      "id": "sand-bagel-roma",
+      "name": "Asiago Bagel Stack - Chicken Roma",
+      "category": "Sandwiches",
+      "bread": "Asiago Cheese Bagel",
+      "description": "Grilled chicken, fresh mozzarella, vine-ripened tomatoes, basil, and creamy pesto stacked on a freshly baked Asiago Cheese Bagel.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Whole",
+      "portions": {
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 610,
+          "fatCal": 250,
+          "fat": 27,
+          "satFat": 10,
+          "transFat": 0,
+          "chol": 95,
+          "sodium": 1120,
+          "carb": 59,
+          "fiber": 3,
+          "sugar": 6,
+          "protein": 31
+        }
+      }
+    },
+    {
+      "id": "sand-bagel-steak",
+      "name": "Asiago Bagel Stack - Spicy Steak",
+      "category": "Sandwiches",
+      "bread": "Asiago Cheese Bagel",
+      "description": "Marinated steak, provolone, jalapeños, pickled red onions, and spicy salsa verde on an Asiago Cheese Bagel.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Whole",
+      "portions": {
+        "Whole": {
+          "serving": "1 Sandwich",
+          "cal": 630,
+          "fatCal": 230,
+          "fat": 26,
+          "satFat": 13,
+          "transFat": 0,
+          "chol": 100,
+          "sodium": 1480,
+          "carb": 62,
+          "fiber": 4,
+          "sugar": 7,
+          "protein": 39
+        }
+      }
+    },
+    {
+      "id": "sal-fuji",
+      "name": "Fuji Apple Chicken Salad",
+      "category": "Salads & Stuffers",
+      "bread": "Sweet White Balsamic Vinaigrette",
+      "description": "Grilled chicken, crisp mixed greens, vine-ripened tomatoes, red onions, toasted pecans, gorgonzola, and crunchy apple chips.",
+      "vegetarian": false,
+      "nutFree": false,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Salad",
+          "cal": 350,
+          "fatCal": 200,
+          "fat": 22,
+          "satFat": 4,
+          "transFat": 0,
+          "chol": 40,
+          "sodium": 890,
+          "carb": 24,
+          "fiber": 3,
+          "sugar": 16,
+          "protein": 16
+        },
+        "Whole": {
+          "serving": "1 Salad",
+          "cal": 710,
+          "fatCal": 400,
+          "fat": 44,
+          "satFat": 8,
+          "transFat": 0,
+          "chol": 85,
+          "sodium": 1770,
+          "carb": 49,
+          "fiber": 5,
+          "sugar": 32,
+          "protein": 32
+        },
+        "Stuffer": {
+          "serving": "1 Stuffer",
+          "cal": 700,
+          "fatCal": 310,
+          "fat": 34,
+          "satFat": 6,
+          "transFat": 0,
+          "chol": 40,
+          "sodium": 1450,
+          "carb": 74,
+          "fiber": 4,
+          "sugar": 25,
+          "protein": 21
+        }
+      }
+    },
+    {
+      "id": "sal-green-goddess",
+      "name": "Green Goddess Cobb Salad with Chicken",
+      "category": "Salads & Stuffers",
+      "bread": "Green Goddess Dressing",
+      "description": "Grilled chicken, avocado, bacon, hard-boiled egg, vine-ripened tomatoes, pickled red onions, and freshly made Green Goddess dressing.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Salad",
+          "cal": 290,
+          "fatCal": 150,
+          "fat": 17,
+          "satFat": 3.5,
+          "transFat": 0,
+          "chol": 140,
+          "sodium": 990,
+          "carb": 15,
+          "fiber": 4,
+          "sugar": 8,
+          "protein": 20
+        },
+        "Whole": {
+          "serving": "1 Salad",
+          "cal": 580,
+          "fatCal": 310,
+          "fat": 34,
+          "satFat": 7,
+          "transFat": 0,
+          "chol": 280,
+          "sodium": 1980,
+          "carb": 30,
+          "fiber": 7,
+          "sugar": 15,
+          "protein": 40
+        },
+        "Stuffer": {
+          "serving": "1 Stuffer",
+          "cal": 600,
+          "fatCal": 240,
+          "fat": 26,
+          "satFat": 4.5,
+          "transFat": 0,
+          "chol": 140,
+          "sodium": 1580,
+          "carb": 61,
+          "fiber": 5,
+          "sugar": 11,
+          "protein": 29
+        }
+      }
+    },
+    {
+      "id": "sal-caesar-chicken",
+      "name": "Caesar Salad with Chicken",
+      "category": "Salads & Stuffers",
+      "bread": "Caesar Dressing & Croutons",
+      "description": "Grilled chicken, crisp romaine, shaved parmesan, and black pepper focaccia croutons tossed in rich Caesar dressing.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Salad",
+          "cal": 340,
+          "fatCal": 210,
+          "fat": 23,
+          "satFat": 7,
+          "transFat": 0,
+          "chol": 60,
+          "sodium": 1310,
+          "carb": 14,
+          "fiber": 2,
+          "sugar": 4,
+          "protein": 18
+        },
+        "Whole": {
+          "serving": "1 Salad",
+          "cal": 670,
+          "fatCal": 420,
+          "fat": 47,
+          "satFat": 13,
+          "transFat": 0.5,
+          "chol": 125,
+          "sodium": 2620,
+          "carb": 27,
+          "fiber": 4,
+          "sugar": 7,
+          "protein": 35
+        },
+        "Stuffer": {
+          "serving": "1 Stuffer",
+          "cal": 720,
+          "fatCal": 380,
+          "fat": 42,
+          "satFat": 10,
+          "transFat": 0.5,
+          "chol": 80,
+          "sodium": 2190,
+          "carb": 57,
+          "fiber": 4,
+          "sugar": 6,
+          "protein": 27
+        }
+      }
+    },
+    {
+      "id": "sal-asian-sesame",
+      "name": "Asian Sesame Chicken Salad",
+      "category": "Salads & Stuffers",
+      "bread": "Asian Sesame Vinaigrette",
+      "description": "Grilled chicken, crisp romaine, cilantro, toasted almonds, sesame seeds, and crunchy wonton strips in Asian Sesame vinaigrette.",
+      "vegetarian": false,
+      "nutFree": false,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Salad",
+          "cal": 260,
+          "fatCal": 140,
+          "fat": 15,
+          "satFat": 2,
+          "transFat": 0,
+          "chol": 35,
+          "sodium": 950,
+          "carb": 17,
+          "fiber": 3,
+          "sugar": 5,
+          "protein": 15
+        },
+        "Whole": {
+          "serving": "1 Salad",
+          "cal": 530,
+          "fatCal": 280,
+          "fat": 31,
+          "satFat": 4,
+          "transFat": 0,
+          "chol": 70,
+          "sodium": 1900,
+          "carb": 33,
+          "fiber": 6,
+          "sugar": 9,
+          "protein": 30
+        },
+        "Stuffer": {
+          "serving": "1 Stuffer",
+          "cal": 580,
+          "fatCal": 230,
+          "fat": 26,
+          "satFat": 3.5,
+          "transFat": 0,
+          "chol": 35,
+          "sodium": 1640,
+          "carb": 64,
+          "fiber": 5,
+          "sugar": 9,
+          "protein": 22
+        }
+      }
+    },
+    {
+      "id": "sal-greek-chicken",
+      "name": "Greek Salad with Chicken",
+      "category": "Salads & Stuffers",
+      "bread": "Greek Dressing",
+      "description": "Grilled chicken, romaine, vine-ripened tomatoes, feta, pepperoncini, Kalamata olives, and red onions in Greek dressing.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Salad",
+          "cal": 380,
+          "fatCal": 280,
+          "fat": 31,
+          "satFat": 6,
+          "transFat": 0,
+          "chol": 50,
+          "sodium": 1320,
+          "carb": 11,
+          "fiber": 3,
+          "sugar": 5,
+          "protein": 15
+        },
+        "Whole": {
+          "serving": "1 Salad",
+          "cal": 760,
+          "fatCal": 560,
+          "fat": 62,
+          "satFat": 13,
+          "transFat": 0,
+          "chol": 100,
+          "sodium": 2630,
+          "carb": 22,
+          "fiber": 5,
+          "sugar": 9,
+          "protein": 30
+        },
+        "Stuffer": {
+          "serving": "1 Stuffer",
+          "cal": 770,
+          "fatCal": 460,
+          "fat": 51,
+          "satFat": 9,
+          "transFat": 0,
+          "chol": 50,
+          "sodium": 1960,
+          "carb": 55,
+          "fiber": 4,
+          "sugar": 6,
+          "protein": 27
+        }
+      }
+    },
+    {
+      "id": "sal-sw-ranch",
+      "name": "Southwest Chicken Ranch Salad",
+      "category": "Salads & Stuffers",
+      "bread": "Chipotle Ranch Dressing",
+      "description": "Grilled chicken, romaine, avocado, roasted corn, black beans, tomatoes, blue corn tortilla strips, and smoky ranch.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Salad",
+          "cal": 400,
+          "fatCal": 270,
+          "fat": 30,
+          "satFat": 5,
+          "transFat": 0,
+          "chol": 55,
+          "sodium": 1040,
+          "carb": 20,
+          "fiber": 5,
+          "sugar": 7,
+          "protein": 15
+        },
+        "Whole": {
+          "serving": "1 Salad",
+          "cal": 810,
+          "fatCal": 530,
+          "fat": 59,
+          "satFat": 10,
+          "transFat": 0,
+          "chol": 110,
+          "sodium": 2080,
+          "carb": 40,
+          "fiber": 10,
+          "sugar": 14,
+          "protein": 30
+        },
+        "Stuffer": {
+          "serving": "1 Stuffer",
+          "cal": 800,
+          "fatCal": 450,
+          "fat": 50,
+          "satFat": 9,
+          "transFat": 0,
+          "chol": 70,
+          "sodium": 1820,
+          "carb": 69,
+          "fiber": 6,
+          "sugar": 10,
+          "protein": 24
+        }
+      }
+    },
+    {
+      "id": "sal-harvest-medley",
+      "name": "Harvest Medley Chicken Salad",
+      "category": "Salads & Stuffers",
+      "bread": "Apple Vinaigrette",
+      "description": "Grilled chicken, mixed greens, roasted sweet potatoes, dried cranberries, candied pecans, gorgonzola, and apple vinaigrette.",
+      "vegetarian": false,
+      "nutFree": false,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Salad",
+          "cal": 440,
+          "fatCal": 210,
+          "fat": 20,
+          "satFat": 4,
+          "transFat": 0,
+          "chol": 40,
+          "sodium": 1050,
+          "carb": 42,
+          "fiber": 3,
+          "sugar": 20,
+          "protein": 20
+        },
+        "Whole": {
+          "serving": "1 Salad",
+          "cal": 880,
+          "fatCal": 420,
+          "fat": 42,
+          "satFat": 8,
+          "transFat": 0,
+          "chol": 85,
+          "sodium": 2100,
+          "carb": 83,
+          "fiber": 7,
+          "sugar": 40,
+          "protein": 40
+        },
+        "Stuffer": {
+          "serving": "1 Stuffer",
+          "cal": 770,
+          "fatCal": 300,
+          "fat": 34,
+          "satFat": 6,
+          "transFat": 0,
+          "chol": 40,
+          "sodium": 1770,
+          "carb": 91,
+          "fiber": 5,
+          "sugar": 28,
+          "protein": 25
+        }
+      }
+    },
+    {
+      "id": "sal-farmhouse",
+      "name": "Farmhouse Crunch Salad",
+      "category": "Salads & Stuffers",
+      "bread": "Creamy Garden Herb Dressing",
+      "description": "Hearty greens, toasted almonds, dried cranberries, shaved parmesan, crisp cucumbers, and creamy garden herb dressing.",
+      "vegetarian": true,
+      "nutFree": false,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Salad",
+          "cal": 400,
+          "fatCal": 270,
+          "fat": 31,
+          "satFat": 7,
+          "transFat": 0,
+          "chol": 25,
+          "sodium": 600,
+          "carb": 20,
+          "fiber": 5,
+          "sugar": 13,
+          "protein": 9
+        },
+        "Whole": {
+          "serving": "1 Salad",
+          "cal": 790,
+          "fatCal": 550,
+          "fat": 61,
+          "satFat": 14,
+          "transFat": 0,
+          "chol": 50,
+          "sodium": 1190,
+          "carb": 40,
+          "fiber": 11,
+          "sugar": 26,
+          "protein": 18
+        },
+        "Stuffer": {
+          "serving": "1 Stuffer",
+          "cal": 790,
+          "fatCal": 460,
+          "fat": 51,
+          "satFat": 11,
+          "transFat": 0,
+          "chol": 40,
+          "sodium": 1380,
+          "carb": 68,
+          "fiber": 7,
+          "sugar": 16,
+          "protein": 18
+        }
+      }
+    },
+    {
+      "id": "sal-garden-steak",
+      "name": "Ultimate Garden Steak Salad",
+      "category": "Salads & Stuffers",
+      "bread": "Zesty Smoky Lemon Vinaigrette",
+      "description": "Marinated seared steak, garden greens, heirloom tomatoes, shaved parmesan, crispy onions, and zesty smoky lemon vinaigrette.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Salad",
+          "cal": 400,
+          "fatCal": 230,
+          "fat": 26,
+          "satFat": 4.5,
+          "transFat": 0,
+          "chol": 50,
+          "sodium": 840,
+          "carb": 26,
+          "fiber": 4,
+          "sugar": 10,
+          "protein": 16
+        },
+        "Whole": {
+          "serving": "1 Salad",
+          "cal": 800,
+          "fatCal": 460,
+          "fat": 52,
+          "satFat": 9,
+          "transFat": 1,
+          "chol": 100,
+          "sodium": 1690,
+          "carb": 55,
+          "fiber": 7,
+          "sugar": 21,
+          "protein": 33
+        },
+        "Stuffer": {
+          "serving": "1 Stuffer",
+          "cal": 790,
+          "fatCal": 410,
+          "fat": 46,
+          "satFat": 8,
+          "transFat": 0.5,
+          "chol": 60,
+          "sodium": 1560,
+          "carb": 70,
+          "fiber": 5,
+          "sugar": 13,
+          "protein": 25
+        }
+      }
+    },
+    {
+      "id": "sal-ranch-blt",
+      "name": "Ranch Parm BLT Salad",
+      "category": "Salads & Stuffers",
+      "bread": "Farmhouse Ranch Dressing",
+      "description": "Crisp romaine, applewood-smoked bacon, vine-ripened tomatoes, shaved parmesan, and creamy Farmhouse Ranch dressing.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Salad",
+          "cal": 380,
+          "fatCal": 280,
+          "fat": 31,
+          "satFat": 9,
+          "transFat": 0,
+          "chol": 45,
+          "sodium": 950,
+          "carb": 14,
+          "fiber": 2,
+          "sugar": 5,
+          "protein": 12
+        },
+        "Whole": {
+          "serving": "1 Salad",
+          "cal": 750,
+          "fatCal": 550,
+          "fat": 62,
+          "satFat": 18,
+          "transFat": 0.5,
+          "chol": 85,
+          "sodium": 1900,
+          "carb": 28,
+          "fiber": 4,
+          "sugar": 11,
+          "protein": 23
+        },
+        "Stuffer": {
+          "serving": "1 Stuffer",
+          "cal": 780,
+          "fatCal": 460,
+          "fat": 51,
+          "satFat": 12,
+          "transFat": 0.5,
+          "chol": 60,
+          "sodium": 1740,
+          "carb": 66,
+          "fiber": 3,
+          "sugar": 9,
+          "protein": 21
+        }
+      }
+    },
+    {
+      "id": "soup-broccoli-cheddar",
+      "name": "Broccoli Cheddar Soup",
+      "category": "Soups & Mac",
+      "bread": "Cup, Bowl, or Sourdough Bread Bowl",
+      "description": "Chopped broccoli, shredded carrots, and select seasonings simmered in a velvety sharp cheddar cheese sauce.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "Cup",
+      "portions": {
+        "Cup": {
+          "serving": "1 Cup",
+          "cal": 280,
+          "fatCal": 180,
+          "fat": 20,
+          "satFat": 13,
+          "transFat": 1.5,
+          "chol": 60,
+          "sodium": 1010,
+          "carb": 17,
+          "fiber": 1,
+          "sugar": 6,
+          "protein": 8
+        },
+        "Bowl": {
+          "serving": "1 1/2 Cups",
+          "cal": 420,
+          "fatCal": 280,
+          "fat": 31,
+          "satFat": 19,
+          "transFat": 2.5,
+          "chol": 90,
+          "sodium": 1520,
+          "carb": 25,
+          "fiber": 1,
+          "sugar": 9,
+          "protein": 12
+        },
+        "Bread Bowl": {
+          "serving": "1 Bread Bowl with Soup",
+          "cal": 930,
+          "fatCal": 210,
+          "fat": 23,
+          "satFat": 13,
+          "transFat": 1.5,
+          "chol": 60,
+          "sodium": 2350,
+          "carb": 152,
+          "fiber": 6,
+          "sugar": 10,
+          "protein": 29
+        }
+      }
+    },
+    {
+      "id": "soup-mac-cheese",
+      "name": "Mac & Cheese",
+      "category": "Soups & Mac",
+      "bread": "Cup, Bowl, or Sourdough Bread Bowl",
+      "description": "Tender shell pasta smothered in a rich, creamy blend of aged white cheddar cheese sauce.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "Cup",
+      "portions": {
+        "Cup": {
+          "serving": "About 1 Cup",
+          "cal": 490,
+          "fatCal": 290,
+          "fat": 32,
+          "satFat": 16,
+          "transFat": 1,
+          "chol": 85,
+          "sodium": 1150,
+          "carb": 34,
+          "fiber": 0,
+          "sugar": 7,
+          "protein": 16
+        },
+        "Bowl": {
+          "serving": "About 2 Cups",
+          "cal": 980,
+          "fatCal": 580,
+          "fat": 64,
+          "satFat": 32,
+          "transFat": 2,
+          "chol": 165,
+          "sodium": 2300,
+          "carb": 68,
+          "fiber": 0,
+          "sugar": 15,
+          "protein": 32
+        },
+        "Bread Bowl": {
+          "serving": "1 Bread Bowl with Mac",
+          "cal": 1140,
+          "fatCal": 310,
+          "fat": 34,
+          "satFat": 16,
+          "transFat": 1,
+          "chol": 85,
+          "sodium": 2490,
+          "carb": 170,
+          "fiber": 5,
+          "sugar": 11,
+          "protein": 37
+        }
+      }
+    },
+    {
+      "id": "soup-bacon-mac",
+      "name": "Bacon Mac & Cheese",
+      "category": "Soups & Mac",
+      "bread": "Cup, Bowl, or Sourdough Bread Bowl",
+      "description": "Classic creamy white cheddar Mac & Cheese topped with smoky applewood-smoked bacon crumbles.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Cup",
+      "portions": {
+        "Cup": {
+          "serving": "About 1 Cup",
+          "cal": 530,
+          "fatCal": 320,
+          "fat": 35,
+          "satFat": 17,
+          "transFat": 1,
+          "chol": 90,
+          "sodium": 1310,
+          "carb": 34,
+          "fiber": 0,
+          "sugar": 8,
+          "protein": 18
+        },
+        "Bowl": {
+          "serving": "About 2 Cups",
+          "cal": 1050,
+          "fatCal": 640,
+          "fat": 71,
+          "satFat": 34,
+          "transFat": 2,
+          "chol": 185,
+          "sodium": 2620,
+          "carb": 68,
+          "fiber": 0,
+          "sugar": 15,
+          "protein": 36
+        },
+        "Bread Bowl": {
+          "serving": "1 Bread Bowl with Mac",
+          "cal": 1170,
+          "fatCal": 340,
+          "fat": 38,
+          "satFat": 17,
+          "transFat": 1,
+          "chol": 90,
+          "sodium": 2650,
+          "carb": 170,
+          "fiber": 5,
+          "sugar": 11,
+          "protein": 39
+        }
+      }
+    },
+    {
+      "id": "soup-creamy-tomato",
+      "name": "Vegetarian Creamy Tomato Soup with Croissant Croutons",
+      "category": "Soups & Mac",
+      "bread": "Cup, Bowl, or Sourdough Bread Bowl",
+      "description": "Vine-ripened pear tomatoes pureed with fresh cream, black pepper, and oregano, topped with buttery croissant croutons.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "Cup",
+      "portions": {
+        "Cup": {
+          "serving": "1 Cup",
+          "cal": 240,
+          "fatCal": 140,
+          "fat": 16,
+          "satFat": 9,
+          "transFat": 0,
+          "chol": 30,
+          "sodium": 760,
+          "carb": 21,
+          "fiber": 1,
+          "sugar": 11,
+          "protein": 3
+        },
+        "Bowl": {
+          "serving": "1 1/2 Cups",
+          "cal": 340,
+          "fatCal": 210,
+          "fat": 23,
+          "satFat": 14,
+          "transFat": 0,
+          "chol": 40,
+          "sodium": 1110,
+          "carb": 30,
+          "fiber": 1,
+          "sugar": 17,
+          "protein": 4
+        },
+        "Bread Bowl": {
+          "serving": "1 Bread Bowl with Soup",
+          "cal": 880,
+          "fatCal": 160,
+          "fat": 18,
+          "satFat": 10,
+          "transFat": 0,
+          "chol": 30,
+          "sodium": 2100,
+          "carb": 157,
+          "fiber": 6,
+          "sugar": 15,
+          "protein": 24
+        }
+      }
+    },
+    {
+      "id": "soup-chicken-noodle",
+      "name": "Homestyle Chicken Noodle Soup",
+      "category": "Soups & Mac",
+      "bread": "Cup, Bowl, or Sourdough Bread Bowl",
+      "description": "Tender chunks of white-meat chicken, mafalda egg noodles, carrots, celery, and herbs in savory chicken broth.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Cup",
+      "portions": {
+        "Cup": {
+          "serving": "1 Cup",
+          "cal": 120,
+          "fatCal": 25,
+          "fat": 3,
+          "satFat": 1,
+          "transFat": 0,
+          "chol": 35,
+          "sodium": 1050,
+          "carb": 14,
+          "fiber": 0,
+          "sugar": 2,
+          "protein": 10
+        },
+        "Bowl": {
+          "serving": "1 Bowl",
+          "cal": 180,
+          "fatCal": 40,
+          "fat": 4.5,
+          "satFat": 1.5,
+          "transFat": 0,
+          "chol": 50,
+          "sodium": 1570,
+          "carb": 21,
+          "fiber": 0,
+          "sugar": 3,
+          "protein": 14
+        },
+        "Bread Bowl": {
+          "serving": "1 Bread Bowl with Soup",
+          "cal": 770,
+          "fatCal": 45,
+          "fat": 5,
+          "satFat": 1.5,
+          "transFat": 0,
+          "chol": 35,
+          "sodium": 2380,
+          "carb": 150,
+          "fiber": 5,
+          "sugar": 6,
+          "protein": 30
+        }
+      }
+    },
+    {
+      "id": "soup-french-onion",
+      "name": "Bistro French Onion Soup",
+      "category": "Soups & Mac",
+      "bread": "Cup, Bowl, or Sourdough Bread Bowl",
+      "description": "Sweet caramelized onions simmered in rich beef broth with sherry, topped with gruyere cheese and black pepper focaccia croutons.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Cup",
+      "portions": {
+        "Cup": {
+          "serving": "1 Cup",
+          "cal": 200,
+          "fatCal": 90,
+          "fat": 10,
+          "satFat": 5,
+          "transFat": 0,
+          "chol": 20,
+          "sodium": 1210,
+          "carb": 22,
+          "fiber": 1,
+          "sugar": 11,
+          "protein": 8
+        },
+        "Bowl": {
+          "serving": "1 1/2 Cups",
+          "cal": 300,
+          "fatCal": 130,
+          "fat": 14,
+          "satFat": 8,
+          "transFat": 0,
+          "chol": 30,
+          "sodium": 1820,
+          "carb": 33,
+          "fiber": 1,
+          "sugar": 16,
+          "protein": 12
+        },
+        "Bread Bowl": {
+          "serving": "1 Bread Bowl with Soup",
+          "cal": 850,
+          "fatCal": 110,
+          "fat": 12,
+          "satFat": 6,
+          "transFat": 0,
+          "chol": 20,
+          "sodium": 2550,
+          "carb": 158,
+          "fiber": 5,
+          "sugar": 15,
+          "protein": 28
+        }
+      }
+    },
+    {
+      "id": "soup-chicken-wild-rice",
+      "name": "Cream of Chicken & Wild Rice Soup",
+      "category": "Soups & Mac",
+      "bread": "Cup, Bowl, or Sourdough Bread Bowl",
+      "description": "Long-grain and wild rice, tender chicken, celery, carrots, and onions simmered in a creamy chicken stock.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Cup",
+      "portions": {
+        "Cup": {
+          "serving": "1 Cup",
+          "cal": 200,
+          "fatCal": 100,
+          "fat": 11,
+          "satFat": 6,
+          "transFat": 0,
+          "chol": 30,
+          "sodium": 930,
+          "carb": 19,
+          "fiber": 2,
+          "sugar": 4,
+          "protein": 6
+        },
+        "Bowl": {
+          "serving": "1 1/2 Cups",
+          "cal": 300,
+          "fatCal": 150,
+          "fat": 16,
+          "satFat": 9,
+          "transFat": 0.5,
+          "chol": 50,
+          "sodium": 1400,
+          "carb": 29,
+          "fiber": 3,
+          "sugar": 6,
+          "protein": 9
+        },
+        "Bread Bowl": {
+          "serving": "1 Bread Bowl with Soup",
+          "cal": 850,
+          "fatCal": 120,
+          "fat": 13,
+          "satFat": 6,
+          "transFat": 0,
+          "chol": 30,
+          "sodium": 2270,
+          "carb": 155,
+          "fiber": 7,
+          "sugar": 8,
+          "protein": 27
+        }
+      }
+    },
+    {
+      "id": "soup-chili",
+      "name": "Hearty Fireside Chili",
+      "category": "Soups & Mac",
+      "bread": "Cup, Bowl, or Sourdough Bread Bowl",
+      "description": "Slow-cooked beef, kidney beans, fire-roasted tomatoes, green chilies, and warm smoky spices.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Cup",
+      "portions": {
+        "Cup": {
+          "serving": "1 Cup",
+          "cal": 270,
+          "fatCal": 90,
+          "fat": 10,
+          "satFat": 5,
+          "transFat": 0,
+          "chol": 15,
+          "sodium": 1150,
+          "carb": 32,
+          "fiber": 6,
+          "sugar": 5,
+          "protein": 13
+        },
+        "Bowl": {
+          "serving": "1 Bowl",
+          "cal": 410,
+          "fatCal": 140,
+          "fat": 15,
+          "satFat": 7,
+          "transFat": 0,
+          "chol": 25,
+          "sodium": 1730,
+          "carb": 49,
+          "fiber": 9,
+          "sugar": 8,
+          "protein": 19
+        },
+        "Bread Bowl": {
+          "serving": "1 Bread Bowl with Chili",
+          "cal": 940,
+          "fatCal": 130,
+          "fat": 14,
+          "satFat": 5,
+          "transFat": 0,
+          "chol": 15,
+          "sodium": 2310,
+          "carb": 163,
+          "fiber": 11,
+          "sugar": 7,
+          "protein": 40
+        }
+      }
+    },
+    {
+      "id": "soup-lasagna",
+      "name": "Three Cheese Lasagna Soup",
+      "category": "Soups & Mac",
+      "bread": "Cup, Bowl, or Sourdough Bread Bowl",
+      "description": "Italian sausage, mafalda pasta, crushed tomatoes, garlic, and herbs topped with ricotta, mozzarella, and parmesan.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Cup",
+      "portions": {
+        "Cup": {
+          "serving": "1 Cup",
+          "cal": 230,
+          "fatCal": 100,
+          "fat": 11,
+          "satFat": 4.5,
+          "transFat": 0,
+          "chol": 45,
+          "sodium": 950,
+          "carb": 22,
+          "fiber": 2,
+          "sugar": 4,
+          "protein": 12
+        },
+        "Bowl": {
+          "serving": "1 Bowl",
+          "cal": 360,
+          "fatCal": 150,
+          "fat": 17,
+          "satFat": 7,
+          "transFat": 0,
+          "chol": 75,
+          "sodium": 1460,
+          "carb": 33,
+          "fiber": 3,
+          "sugar": 7,
+          "protein": 19
+        },
+        "Bread Bowl": {
+          "serving": "1 Bread Bowl with Soup",
+          "cal": 880,
+          "fatCal": 120,
+          "fat": 13,
+          "satFat": 5,
+          "transFat": 0,
+          "chol": 45,
+          "sodium": 2290,
+          "carb": 158,
+          "fiber": 7,
+          "sugar": 8,
+          "protein": 33
+        }
+      }
+    },
+    {
+      "id": "soup-autumn-squash",
+      "name": "Vegetarian Autumn Squash Soup",
+      "category": "Soups & Mac",
+      "bread": "Cup, Bowl, or Sourdough Bread Bowl",
+      "description": "Butternut squash and pumpkin simmered with vegetable broth, honey, apple juice, cinnamon, and roasted pepitas.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "Cup",
+      "portions": {
+        "Cup": {
+          "serving": "1 Cup",
+          "cal": 220,
+          "fatCal": 100,
+          "fat": 11,
+          "satFat": 5,
+          "transFat": 0,
+          "chol": 35,
+          "sodium": 800,
+          "carb": 27,
+          "fiber": 3,
+          "sugar": 22,
+          "protein": 5
+        },
+        "Bowl": {
+          "serving": "1 1/2 Cups",
+          "cal": 330,
+          "fatCal": 150,
+          "fat": 17,
+          "satFat": 7,
+          "transFat": 0,
+          "chol": 50,
+          "sodium": 1210,
+          "carb": 41,
+          "fiber": 5,
+          "sugar": 33,
+          "protein": 8
+        },
+        "Bread Bowl": {
+          "serving": "1 Bread Bowl with Soup",
+          "cal": 860,
+          "fatCal": 120,
+          "fat": 13,
+          "satFat": 5,
+          "transFat": 0,
+          "chol": 35,
+          "sodium": 2140,
+          "carb": 163,
+          "fiber": 8,
+          "sugar": 26,
+          "protein": 27
+        }
+      }
+    },
+    {
+      "id": "soup-baked-potato",
+      "name": "Rustic Baked Potato Soup",
+      "category": "Soups & Mac",
+      "bread": "Cup, Bowl, or Sourdough Bread Bowl",
+      "description": "Hearty russet potatoes simmered with cream, bacon, cheddar cheese, chives, and black pepper.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Cup",
+      "portions": {
+        "Cup": {
+          "serving": "1 Cup",
+          "cal": 280,
+          "fatCal": 150,
+          "fat": 16,
+          "satFat": 9,
+          "transFat": 0,
+          "chol": 55,
+          "sodium": 1050,
+          "carb": 25,
+          "fiber": 1,
+          "sugar": 4,
+          "protein": 9
+        },
+        "Bowl": {
+          "serving": "1 1/2 Cups",
+          "cal": 430,
+          "fatCal": 230,
+          "fat": 26,
+          "satFat": 14,
+          "transFat": 0.5,
+          "chol": 85,
+          "sodium": 1660,
+          "carb": 38,
+          "fiber": 2,
+          "sugar": 6,
+          "protein": 14
+        },
+        "Bread Bowl": {
+          "serving": "1 Bread Bowl with Soup",
+          "cal": 920,
+          "fatCal": 170,
+          "fat": 19,
+          "satFat": 10,
+          "transFat": 0,
+          "chol": 55,
+          "sodium": 2390,
+          "carb": 161,
+          "fiber": 6,
+          "sugar": 8,
+          "protein": 29
+        }
+      }
+    },
+    {
+      "id": "bowl-all-in-veggie",
+      "name": "All-In Veggie Market Bowl",
+      "category": "Market Bowls",
+      "bread": "Warm Grain & Greens Base",
+      "description": "Ancient grains, arugula, avocado, roasted sweet potatoes, black beans, tomatoes, feta, and lemon herb tahini.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Bowl",
+          "cal": 450,
+          "fatCal": 220,
+          "fat": 24,
+          "satFat": 4.5,
+          "transFat": 0,
+          "chol": 10,
+          "sodium": 850,
+          "carb": 50,
+          "fiber": 5,
+          "sugar": 12,
+          "protein": 7
+        },
+        "Whole": {
+          "serving": "1 Bowl",
+          "cal": 910,
+          "fatCal": 440,
+          "fat": 49,
+          "satFat": 9,
+          "transFat": 0.5,
+          "chol": 15,
+          "sodium": 1700,
+          "carb": 101,
+          "fiber": 10,
+          "sugar": 24,
+          "protein": 14
+        }
+      }
+    },
+    {
+      "id": "bowl-carnitas-elote",
+      "name": "Carnitas Elote Market Bowl",
+      "category": "Market Bowls",
+      "bread": "Warm Cilantro Lime Grain Base",
+      "description": "Slow-braised pork carnitas, roasted street corn, black beans, cotija cheese, cilantro, and chipotle crema.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Bowl",
+          "cal": 550,
+          "fatCal": 280,
+          "fat": 32,
+          "satFat": 7,
+          "transFat": 0,
+          "chol": 65,
+          "sodium": 1320,
+          "carb": 43,
+          "fiber": 6,
+          "sugar": 7,
+          "protein": 22
+        },
+        "Whole": {
+          "serving": "1 Bowl",
+          "cal": 1100,
+          "fatCal": 570,
+          "fat": 63,
+          "satFat": 13,
+          "transFat": 1,
+          "chol": 125,
+          "sodium": 2650,
+          "carb": 86,
+          "fiber": 11,
+          "sugar": 13,
+          "protein": 44
+        }
+      }
+    },
+    {
+      "id": "bowl-sesame-ginger",
+      "name": "Sesame Ginger Chicken Market Bowl",
+      "category": "Market Bowls",
+      "bread": "Warm Brown Rice & Quinoa Base",
+      "description": "Grilled chicken, brown rice & quinoa, edamame, pickled carrots, cucumbers, toasted almonds, and sesame ginger dressing.",
+      "vegetarian": false,
+      "nutFree": false,
+      "defaultPortion": "Half",
+      "portions": {
+        "Half": {
+          "serving": "1/2 Bowl",
+          "cal": 470,
+          "fatCal": 200,
+          "fat": 22,
+          "satFat": 3,
+          "transFat": 0,
+          "chol": 35,
+          "sodium": 1600,
+          "carb": 47,
+          "fiber": 5,
+          "sugar": 14,
+          "protein": 19
+        },
+        "Whole": {
+          "serving": "1 Bowl",
+          "cal": 930,
+          "fatCal": 400,
+          "fat": 44,
+          "satFat": 6,
+          "transFat": 0,
+          "chol": 70,
+          "sodium": 3200,
+          "carb": 95,
+          "fiber": 11,
+          "sugar": 28,
+          "protein": 38
+        }
+      }
+    },
+    {
+      "id": "gng-caesar-wrap",
+      "name": "Chicken Caesar Wrap",
+      "category": "Grab N Go & Sides",
+      "bread": "Whole Grain Lahvash Wrap",
+      "description": "Grilled chicken, crisp romaine, shaved parmesan, and Caesar dressing wrapped in a soft whole grain lahvash.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "1 Wrap",
+      "portions": {
+        "1 Wrap": {
+          "serving": "1 Wrap",
+          "cal": 480,
+          "fatCal": 200,
+          "fat": 22,
+          "satFat": 6,
+          "transFat": 0,
+          "chol": 55,
+          "sodium": 1510,
+          "carb": 41,
+          "fiber": 14,
+          "sugar": 6,
+          "protein": 32
+        }
+      }
+    },
+    {
+      "id": "gng-green-goddess-wrap",
+      "name": "Green Goddess Chicken Wrap",
+      "category": "Grab N Go & Sides",
+      "bread": "Whole Grain Lahvash Wrap",
+      "description": "Grilled chicken, fresh avocado, mixed greens, tomatoes, pickled onions, and Green Goddess dressing in a high-fiber lahvash wrap.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "1 Wrap",
+      "portions": {
+        "1 Wrap": {
+          "serving": "1 Wrap",
+          "cal": 460,
+          "fatCal": 160,
+          "fat": 18,
+          "satFat": 3,
+          "transFat": 0,
+          "chol": 45,
+          "sodium": 1340,
+          "carb": 46,
+          "fiber": 14,
+          "sugar": 10,
+          "protein": 32
+        }
+      }
+    },
+    {
+      "id": "gng-frontega-wrap",
+      "name": "Frontega Chicken Wrap",
+      "category": "Grab N Go & Sides",
+      "bread": "Whole Grain Lahvash Wrap",
+      "description": "Smoked pulled chicken, fresh mozzarella, vine-ripened tomatoes, basil, and chipotle aioli rolled in whole grain lahvash.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "1 Wrap",
+      "portions": {
+        "1 Wrap": {
+          "serving": "1 Wrap",
+          "cal": 450,
+          "fatCal": 190,
+          "fat": 22,
+          "satFat": 6,
+          "transFat": 0,
+          "chol": 70,
+          "sodium": 1170,
+          "carb": 37,
+          "fiber": 12,
+          "sugar": 6,
+          "protein": 30
+        }
+      }
+    },
+    {
+      "id": "gng-turkey-wrap",
+      "name": "Turkey & Cheddar Wrap",
+      "category": "Grab N Go & Sides",
+      "bread": "Whole Grain Lahvash Wrap",
+      "description": "Oven-roasted turkey breast, aged white cheddar, crisp greens, tomatoes, and signature sauce in whole grain lahvash.",
+      "vegetarian": false,
+      "nutFree": true,
+      "defaultPortion": "1 Wrap",
+      "portions": {
+        "1 Wrap": {
+          "serving": "1 Wrap",
+          "cal": 460,
+          "fatCal": 190,
+          "fat": 22,
+          "satFat": 6,
+          "transFat": 0,
+          "chol": 55,
+          "sodium": 1160,
+          "carb": 38,
+          "fiber": 12,
+          "sugar": 6,
+          "protein": 32
+        }
+      }
+    },
+    {
+      "id": "side-baguette",
+      "name": "French Baguette Side Portion",
+      "category": "Grab N Go & Sides",
+      "bread": "3 1/2 Inch Freshly Baked Slice",
+      "description": "Crusty on the outside, soft and chewy inside—our signature freshly baked French baguette side.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "1 Side",
+      "portions": {
+        "1 Side": {
+          "serving": "3 1/2 inch slice",
+          "cal": 190,
+          "fatCal": 5,
+          "fat": 0.5,
+          "satFat": 0,
+          "transFat": 0,
+          "chol": 0,
+          "sodium": 390,
+          "carb": 38,
+          "fiber": 1,
+          "sugar": 1,
+          "protein": 6
+        }
+      }
+    },
+    {
+      "id": "side-chips",
+      "name": "Kettle Cooked Potato Chips",
+      "category": "Grab N Go & Sides",
+      "bread": "1 Bag",
+      "description": "Thick-cut, crunchy kettle-cooked potato chips lightly seasoned with sea salt.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "1 Bag",
+      "portions": {
+        "1 Bag": {
+          "serving": "1 package",
+          "cal": 150,
+          "fatCal": 80,
+          "fat": 9,
+          "satFat": 1,
+          "transFat": 0,
+          "chol": 0,
+          "sodium": 75,
+          "carb": 17,
+          "fiber": 1,
+          "sugar": 0,
+          "protein": 2
+        }
+      }
+    },
+    {
+      "id": "side-apple",
+      "name": "Apple",
+      "category": "Grab N Go & Sides",
+      "bread": "Fresh Whole Fruit",
+      "description": "Crisp, refreshing whole red apple—a naturally sweet lunch pairing.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "1 Apple",
+      "portions": {
+        "1 Apple": {
+          "serving": "1 Apple",
+          "cal": 80,
+          "fatCal": 0,
+          "fat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "chol": 0,
+          "sodium": 0,
+          "carb": 21,
+          "fiber": 5,
+          "sugar": 16,
+          "protein": 0
+        }
+      }
+    },
+    {
+      "id": "side-fruit-cup",
+      "name": "Fruit Cup",
+      "category": "Grab N Go & Sides",
+      "bread": "Fresh Seasonal Medley",
+      "description": "Freshly cut seasonal pineapple, cantaloupe, honeydew, strawberries, and grapes.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "1 Cup",
+      "portions": {
+        "1 Cup": {
+          "serving": "1 container",
+          "cal": 60,
+          "fatCal": 0,
+          "fat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "chol": 0,
+          "sodium": 25,
+          "carb": 14,
+          "fiber": 1,
+          "sugar": 12,
+          "protein": 1
+        }
+      }
+    },
+    {
+      "id": "side-yogurt",
+      "name": "Greek Yogurt with Berries",
+      "category": "Grab N Go & Sides",
+      "bread": "1 Parfait",
+      "description": "Creamy honey-kissed Greek yogurt layered with fresh strawberries, blueberries, and crunchy maple butter pecan granola.",
+      "vegetarian": true,
+      "nutFree": false,
+      "defaultPortion": "1 Parfait",
+      "portions": {
+        "1 Parfait": {
+          "serving": "1 Parfait",
+          "cal": 250,
+          "fatCal": 90,
+          "fat": 10,
+          "satFat": 5,
+          "transFat": 0,
+          "chol": 25,
+          "sodium": 80,
+          "carb": 27,
+          "fiber": 2,
+          "sugar": 16,
+          "protein": 15
+        }
+      }
+    },
+    {
+      "id": "drink-strawberry-basil",
+      "name": "Strawberry Basil Lemonade Fresca",
+      "category": "Bakery & Drinks",
+      "bread": "20 fl oz or 30 fl oz",
+      "description": "Refreshing lemonade infused with real strawberry puree and garden-fresh basil notes.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "20 fl oz",
+      "portions": {
+        "20 fl oz": {
+          "serving": "20 fl oz (591 mL)",
+          "cal": 150,
+          "fatCal": 0,
+          "fat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "chol": 0,
+          "sodium": 15,
+          "carb": 38,
+          "fiber": 1,
+          "sugar": 32,
+          "protein": 0
+        },
+        "30 fl oz": {
+          "serving": "30 fl oz (887 mL)",
+          "cal": 220,
+          "fatCal": 0,
+          "fat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "chol": 0,
+          "sodium": 20,
+          "carb": 56,
+          "fiber": 1,
+          "sugar": 49,
+          "protein": 0
+        }
+      }
+    },
+    {
+      "id": "drink-passionfruit",
+      "name": "Passionfruit Paradise Energy Refresher",
+      "category": "Bakery & Drinks",
+      "bread": "20 fl oz or 30 fl oz • Naturally Flavored",
+      "description": "Tropical passionfruit refresher with gentle plant-based caffeine (35mg / 55mg) served over ice.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "20 fl oz",
+      "portions": {
+        "20 fl oz": {
+          "serving": "20 fl oz with ice",
+          "cal": 130,
+          "fatCal": 0,
+          "fat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "chol": 0,
+          "sodium": 10,
+          "carb": 33,
+          "fiber": 0,
+          "sugar": 30,
+          "protein": 0
+        },
+        "30 fl oz": {
+          "serving": "30 fl oz with ice",
+          "cal": 210,
+          "fatCal": 0,
+          "fat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "chol": 0,
+          "sodium": 15,
+          "carb": 47,
+          "fiber": 0,
+          "sugar": 46,
+          "protein": 0
+        }
+      }
+    },
+    {
+      "id": "drink-agave-lemonade",
+      "name": "Agave Lemonade",
+      "category": "Bakery & Drinks",
+      "bread": "20 fl oz or 30 fl oz",
+      "description": "Bright, tangy lemon juice lightly sweetened with organic blue agave nectar.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "20 fl oz",
+      "portions": {
+        "20 fl oz": {
+          "serving": "20 fl oz (591 mL)",
+          "cal": 210,
+          "fatCal": 0,
+          "fat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "chol": 0,
+          "sodium": 15,
+          "carb": 52,
+          "fiber": 0,
+          "sugar": 48,
+          "protein": 0
+        },
+        "30 fl oz": {
+          "serving": "30 fl oz (887 mL)",
+          "cal": 320,
+          "fatCal": 0,
+          "fat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "chol": 0,
+          "sodium": 20,
+          "carb": 78,
+          "fiber": 0,
+          "sugar": 72,
+          "protein": 0
+        }
+      }
+    },
+    {
+      "id": "drink-unsweet-tea",
+      "name": "Unsweetened Iced Tea",
+      "category": "Bakery & Drinks",
+      "bread": "20 fl oz or 30 fl oz",
+      "description": "Freshly brewed black iced tea served crisp and unsweetened over ice.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "20 fl oz",
+      "portions": {
+        "20 fl oz": {
+          "serving": "20 fl oz (591 mL)",
+          "cal": 5,
+          "fatCal": 0,
+          "fat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "chol": 0,
+          "sodium": 20,
+          "carb": 2,
+          "fiber": 0,
+          "sugar": 0,
+          "protein": 0
+        },
+        "30 fl oz": {
+          "serving": "30 fl oz (887 mL)",
+          "cal": 10,
+          "fatCal": 0,
+          "fat": 0,
+          "satFat": 0,
+          "transFat": 0,
+          "chol": 0,
+          "sodium": 25,
+          "carb": 3,
+          "fiber": 0,
+          "sugar": 0,
+          "protein": 0
+        }
+      }
+    },
+    {
+      "id": "sweet-kitchen-sink",
+      "name": "Kitchen Sink Cookie",
+      "category": "Bakery & Drinks",
+      "bread": "Freshly Baked Bakery Treat",
+      "description": "Oversized cookie packed with semi-sweet chocolate, milk chocolate, caramel pieces, pretzels, and flaky sea salt.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "1 Cookie",
+      "portions": {
+        "1 Cookie": {
+          "serving": "1 Cookie",
+          "cal": 810,
+          "fatCal": 380,
+          "fat": 42,
+          "satFat": 26,
+          "transFat": 1,
+          "chol": 65,
+          "sodium": 840,
+          "carb": 100,
+          "fiber": 3,
+          "sugar": 56,
+          "protein": 7
+        }
+      }
+    },
+    {
+      "id": "sweet-choc-chipper",
+      "name": "Chocolate Chipper Cookie",
+      "category": "Bakery & Drinks",
+      "bread": "Freshly Baked Bakery Treat",
+      "description": "Soft-baked bakery classic loaded with rich semi-sweet chocolate chunks and chips.",
+      "vegetarian": true,
+      "nutFree": true,
+      "defaultPortion": "1 Cookie",
+      "portions": {
+        "1 Cookie": {
+          "serving": "1 Cookie",
+          "cal": 390,
+          "fatCal": 170,
+          "fat": 18,
+          "satFat": 11,
+          "transFat": 0,
+          "chol": 40,
+          "sodium": 330,
+          "carb": 52,
+          "fiber": 1,
+          "sugar": 31,
+          "protein": 4
+        }
+      }
+    },
+    {
+      "id": "sweet-dubai-pistachio",
+      "name": "Dubai Style Chocolate Pistachio Cookie",
+      "category": "Bakery & Drinks",
+      "bread": "Limited Bakery Specialty",
+      "description": "Decadent chocolate cookie infused with roasted pistachio cream and crisp toasted kataifi pastry.",
+      "vegetarian": true,
+      "nutFree": false,
+      "defaultPortion": "1 Cookie",
+      "portions": {
+        "1 Cookie": {
+          "serving": "1 Cookie",
+          "cal": 220,
+          "fatCal": 120,
+          "fat": 13,
+          "satFat": 5,
+          "transFat": 0,
+          "chol": 30,
+          "sodium": 65,
+          "carb": 25,
+          "fiber": 2,
+          "sugar": 14,
+          "protein": 4
+        }
+      }
+    }
+  ]
+}
